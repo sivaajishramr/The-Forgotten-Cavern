@@ -1,0 +1,493 @@
+fileFormatVersion: 2
+guid: 559eddd5353da1a4383709623d660d36
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -1686336261404292538
+    second: CavernHUD_0
+  - first:
+      213: 7878689519724654642
+    second: CavernHUD_1
+  - first:
+      213: 7998055529680393706
+    second: CavernHUD_2
+  - first:
+      213: 348147999172587841
+    second: CavernHUD_3
+  - first:
+      213: -8845278796908776595
+    second: CavernHUD_4
+  - first:
+      213: -539867838869102658
+    second: CavernHUD_5
+  - first:
+      213: 7591597570433811274
+    second: CavernHUD_6
+  - first:
+      213: 3043446146666649628
+    second: CavernHUD_7
+  - first:
+      213: -2266426715362920940
+    second: CavernHUD_8
+  - first:
+      213: -9131808643315793744
+    second: CavernHUD_9
+  - first:
+      213: -8419156103668072974
+    second: CavernHUD_10
+  - first:
+      213: -7379587215853931176
+    second: CavernHUD_11
+  - first:
+      213: -8241908748819628209
+    second: CavernHUD_12
+  - first:
+      213: -7675198353735714380
+    second: CavernHUD_13
+  - first:
+      213: -2280427118937208078
+    second: CavernHUD_14
+  - first:
+      213: 5881158717001150820
+    second: CavernHUD_15
+  - first:
+      213: 3679821145397420767
+    second: CavernHUD_16
+  - first:
+      213: 4031332539956568912
+    second: CavernHUD_17
+  - first:
+      213: -5531747723165404603
+    second: CavernHUD_18
+  - first:
+      213: -91889553238880855
+    second: CavernHUD_19
+  - first:
+      213: 9139471332124923383
+    second: CavernHUD_20
+  - first:
+      213: -2454368440372722723
+    second: CavernHUD_21
+  - first:
+      213: -4604981258188836833
+    second: CavernHUD_22
+  - first:
+      213: 4115149210788886924
+    second: CavernHUD_23
+  - first:
+      213: 8560083146669432666
+    second: CavernHUD_24
+  - first:
+      213: -6460430859957376061
+    second: CavernHUD_25
+  - first:
+      213: -6094807774942081452
+    second: CavernHUD_26
+  - first:
+      213: 8925454695203679548
+    second: CavernHUD_27
+  - first:
+      213: 8299810406327983327
+    second: CavernHUD_28
+  - first:
+      213: 7978036150958017874
+    second: CavernHUD_29
+  - first:
+      213: -4648575594164453591
+    second: CavernHUD_30
+  - first:
+      213: 1974755392710913944
+    second: CavernHUD_31
+  - first:
+      213: 7556988138733824756
+    second: CavernHUD_32
+  - first:
+      213: 4661828502550246129
+    second: CavernHUD_33
+  - first:
+      213: -4180651643668412159
+    second: CavernHUD_34
+  - first:
+      213: 3694719616399123396
+    second: CavernHUD_35
+  - first:
+      213: 6992859404724592599
+    second: CavernHUD_36
+  - first:
+      213: 1950465327515860581
+    second: CavernHUD_37
+  - first:
+      213: 3382913754960249266
+    second: CavernHUD_38
+  - first:
+      213: 4400777760010930863
+    second: CavernHUD_39
+  - first:
+      213: 6224688527131444378
+    second: CavernHUD_40
+  - first:
+      213: 9025852367151131388
+    second: CavernHUD_41
+  - first:
+      213: 5649606191975778001
+    second: CavernHUD_42
+  - first:
+      213: 9121019954955444094
+    second: CavernHUD_43
+  - first:
+      213: -2561888588810297131
+    second: CavernHUD_44
+  - first:
+      213: -223697988959690123
+    second: CavernHUD_45
+  - first:
+      213: 1810598591628150329
+    second: CavernHUD_46
+  - first:
+      213: -2791237463257818711
+    second: CavernHUD_47
+  - first:
+      213: 7157695841163097139
+    second: CavernHUD_48
+  - first:
+      213: -2048470048393290831
+    second: CavernHUD_49
+  - first:
+      213: -6225429137734764436
+    second: CavernHUD_50
+  - first:
+      213: -8001805965369042470
+    second: CavernHUD_51
+  - first:
+      213: -3982187530158331743
+    second: CavernHUD_52
+  - first:
+      213: -6455086669098633856
+    second: CavernHUD_53
+  - first:
+      213: -6604750889803060951
+    second: CavernHUD_54
+  - first:
+      213: 7579821628552740080
+    second: CavernHUD_55
+  - first:
+      213: -2134871022971156781
+    second: CavernHUD_56
+  - first:
+      213: -4304655097171879173
+    second: CavernHUD_57
+  - first:
+      213: 1712228735938563078
+    second: CavernHUD_58
+  - first:
+      213: -3843684586024462115
+    second: CavernHUD_59
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: HUD_CrestFrame
+      rect:
+        serializedVersion: 2
+        x: 41
+        y: 528
+        width: 1740
+        height: 1002
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 64a0327da1ee898e0800000000000000
+      internalID: -1686336261404292538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Heart_Full
+      rect:
+        serializedVersion: 2
+        x: 1956
+        y: 773
+        width: 449
+        height: 407
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 230f7c6006ab65d60800000000000000
+      internalID: 7878689519724654642
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: ManaBar_Frame
+      rect:
+        serializedVersion: 2
+        x: 153
+        y: 101
+        width: 1415
+        height: 404
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: ae5d274f02dcefe60800000000000000
+      internalID: 7998055529680393706
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icon_MagicBolt
+      rect:
+        serializedVersion: 2
+        x: 1629
+        y: 0
+        width: 411
+        height: 568
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 45ec940de94ea6ba0800000000000000
+      internalID: -6094807774942081452
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Icon_AncestralDash
+      rect:
+        serializedVersion: 2
+        x: 2111
+        y: 75
+        width: 442
+        height: 503
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: c3d257691c59ddb70800000000000000
+      internalID: 8925454695203679548
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 05a710c9b40eb894e8deea9f9e2c68f8
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      CavernHUD_10: -8419156103668072974
+      CavernHUD_11: -7379587215853931176
+      CavernHUD_12: -8241908748819628209
+      CavernHUD_13: -7675198353735714380
+      CavernHUD_14: -2280427118937208078
+      CavernHUD_15: 5881158717001150820
+      CavernHUD_16: 3679821145397420767
+      CavernHUD_17: 4031332539956568912
+      CavernHUD_18: -5531747723165404603
+      CavernHUD_19: -91889553238880855
+      CavernHUD_20: 9139471332124923383
+      CavernHUD_21: -2454368440372722723
+      CavernHUD_22: -4604981258188836833
+      CavernHUD_23: 4115149210788886924
+      CavernHUD_24: 8560083146669432666
+      CavernHUD_25: -6460430859957376061
+      CavernHUD_28: 8299810406327983327
+      CavernHUD_29: 7978036150958017874
+      CavernHUD_3: 348147999172587841
+      CavernHUD_30: -4648575594164453591
+      CavernHUD_31: 1974755392710913944
+      CavernHUD_32: 7556988138733824756
+      CavernHUD_33: 4661828502550246129
+      CavernHUD_34: -4180651643668412159
+      CavernHUD_35: 3694719616399123396
+      CavernHUD_36: 6992859404724592599
+      CavernHUD_37: 1950465327515860581
+      CavernHUD_38: 3382913754960249266
+      CavernHUD_39: 4400777760010930863
+      CavernHUD_4: -8845278796908776595
+      CavernHUD_40: 6224688527131444378
+      CavernHUD_41: 9025852367151131388
+      CavernHUD_42: 5649606191975778001
+      CavernHUD_43: 9121019954955444094
+      CavernHUD_44: -2561888588810297131
+      CavernHUD_45: -223697988959690123
+      CavernHUD_46: 1810598591628150329
+      CavernHUD_47: -2791237463257818711
+      CavernHUD_48: 7157695841163097139
+      CavernHUD_49: -2048470048393290831
+      CavernHUD_5: -539867838869102658
+      CavernHUD_50: -6225429137734764436
+      CavernHUD_51: -8001805965369042470
+      CavernHUD_52: -3982187530158331743
+      CavernHUD_53: -6455086669098633856
+      CavernHUD_54: -6604750889803060951
+      CavernHUD_55: 7579821628552740080
+      CavernHUD_56: -2134871022971156781
+      CavernHUD_57: -4304655097171879173
+      CavernHUD_58: 1712228735938563078
+      CavernHUD_59: -3843684586024462115
+      CavernHUD_6: 7591597570433811274
+      CavernHUD_7: 3043446146666649628
+      CavernHUD_8: -2266426715362920940
+      CavernHUD_9: -9131808643315793744
+      HUD_CrestFrame: -1686336261404292538
+      Heart_Full: 7878689519724654642
+      Icon_AncestralDash: 8925454695203679548
+      Icon_MagicBolt: -6094807774942081452
+      ManaBar_Frame: 7998055529680393706
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

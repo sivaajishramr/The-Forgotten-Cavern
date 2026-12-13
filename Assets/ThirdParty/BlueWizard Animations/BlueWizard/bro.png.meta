@@ -1,0 +1,638 @@
+fileFormatVersion: 2
+guid: 0d2a4c7e91ea103439a3e83adb984e20
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -4285691637859122442
+    second: ChatGPT Image Aug 12, 2026, 05_11_38 PM_0
+  - first:
+      213: 7834250549241416616
+    second: ChatGPT Image Aug 12, 2026, 05_11_38 PM_1
+  - first:
+      213: 9132962298688091053
+    second: ChatGPT Image Aug 12, 2026, 05_11_38 PM_2
+  - first:
+      213: -3630997830176561339
+    second: ChatGPT Image Aug 12, 2026, 05_11_38 PM_3
+  - first:
+      213: -7457685850667298345
+    second: ChatGPT Image Aug 12, 2026, 05_11_38 PM_4
+  - first:
+      213: -3566598187236679773
+    second: ChatGPT Image Aug 12, 2026, 05_11_38 PM_5
+  - first:
+      213: -4764490795555195969
+    second: ChatGPT Image Aug 12, 2026, 05_11_38 PM_6
+  - first:
+      213: 4019415550483115673
+    second: ChatGPT Image Aug 12, 2026, 05_11_38 PM_7
+  - first:
+      213: -6936049214821994813
+    second: ChatGPT Image Aug 12, 2026, 05_11_38 PM_8
+  - first:
+      213: 4964221678807195566
+    second: ChatGPT Image Aug 12, 2026, 05_11_38 PM_9
+  - first:
+      213: -6403706822644113447
+    second: ChatGPT Image Aug 12, 2026, 05_11_38 PM_10
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: bro_0
+      rect:
+        serializedVersion: 2
+        x: 80
+        y: 746
+        width: 187
+        height: 278
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 25d1d4e7b61a4dc4996bdf21fdf2459d
+      internalID: 1009449627
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bro_1
+      rect:
+        serializedVersion: 2
+        x: 369
+        y: 756
+        width: 207
+        height: 268
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2f4ecfca3b966f84fa3ca00b3a2c338e
+      internalID: -1323381855
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bro_2
+      rect:
+        serializedVersion: 2
+        x: 678
+        y: 746
+        width: 184
+        height: 277
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 005c4dbe5972c3046a1649510eea0d65
+      internalID: -515370709
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bro_3
+      rect:
+        serializedVersion: 2
+        x: 959
+        y: 751
+        width: 195
+        height: 273
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a75d2ab21ce87e3419659a9165c216b2
+      internalID: 1815572184
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bro_4
+      rect:
+        serializedVersion: 2
+        x: 1252
+        y: 749
+        width: 210
+        height: 275
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 10bbb34777a12c548a4384543786560b
+      internalID: 613448993
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bro_5
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 503
+        width: 220
+        height: 250
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: fd53e5c91ff027e4ca64d92202696a78
+      internalID: 1380560702
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bro_6
+      rect:
+        serializedVersion: 2
+        x: 330
+        y: 507
+        width: 246
+        height: 241
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a8416bbae9ce16943aefd48c3ee46fb1
+      internalID: 1286691168
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bro_7
+      rect:
+        serializedVersion: 2
+        x: 662
+        y: 512
+        width: 184
+        height: 244
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 9f938dd0e60213341a158f8ccaa5d077
+      internalID: 1578200506
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bro_8
+      rect:
+        serializedVersion: 2
+        x: 923
+        y: 513
+        width: 236
+        height: 243
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ed043b0a3b1c77a41832e459ba5fd531
+      internalID: 2081390875
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bro_9
+      rect:
+        serializedVersion: 2
+        x: 1218
+        y: 510
+        width: 251
+        height: 243
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c5f4e3f7f6b1b234584d23bbb1f0cd9a
+      internalID: -2099217055
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bro_10
+      rect:
+        serializedVersion: 2
+        x: 38
+        y: 252
+        width: 254
+        height: 248
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d008314b66a879d41a709120439ddf7d
+      internalID: 164550286
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bro_11
+      rect:
+        serializedVersion: 2
+        x: 358
+        y: 259
+        width: 243
+        height: 245
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1c1566a5b66f51e47be8928ec3ae0d55
+      internalID: -465745351
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bro_12
+      rect:
+        serializedVersion: 2
+        x: 625
+        y: 256
+        width: 281
+        height: 252
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a2dd9af7014ef5b42b89ae5d49d90f8f
+      internalID: 2008823884
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bro_13
+      rect:
+        serializedVersion: 2
+        x: 945
+        y: 262
+        width: 225
+        height: 239
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b529026f616b3914a91db59756d9bfc0
+      internalID: -937941434
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bro_14
+      rect:
+        serializedVersion: 2
+        x: 1231
+        y: 263
+        width: 228
+        height: 242
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ddfc3e89e5ca1a64cbfc10dc6ca8bae7
+      internalID: -641006691
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bro_15
+      rect:
+        serializedVersion: 2
+        x: 24
+        y: 13
+        width: 258
+        height: 246
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 34a0735e160cb3447a8efe35910b3a0b
+      internalID: 244321996
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bro_16
+      rect:
+        serializedVersion: 2
+        x: 336
+        y: 7
+        width: 239
+        height: 250
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ca20bad7e57cb5146afe9c10be28a75b
+      internalID: 1758320071
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bro_17
+      rect:
+        serializedVersion: 2
+        x: 616
+        y: 12
+        width: 286
+        height: 251
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 64faaadf3572ad1489f7acab678f4ba1
+      internalID: 649353307
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bro_18
+      rect:
+        serializedVersion: 2
+        x: 928
+        y: 7
+        width: 231
+        height: 256
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 48bdfd18649b4034995e1f758a8f68ca
+      internalID: -274545761
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: bro_19
+      rect:
+        serializedVersion: 2
+        x: 1221
+        y: 10
+        width: 249
+        height: 252
+      alignment: 0
+      pivot: {x: 0, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b248bed64c8822f4ba05bc6d24e34466
+      internalID: -1633438154
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 981f315d90cd8644caabe42013f108a1
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceOnImport
+        value: False
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":5.0,"y":4.0},"gridSpriteSize":{"x":300.0,"y":300.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.5},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":0,"pivotUnitMode":0,"slicingType":0,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      ChatGPT Image Aug 12, 2026, 05_11_38 PM_0: -4285691637859122442
+      ChatGPT Image Aug 12, 2026, 05_11_38 PM_1: 7834250549241416616
+      ChatGPT Image Aug 12, 2026, 05_11_38 PM_10: -6403706822644113447
+      ChatGPT Image Aug 12, 2026, 05_11_38 PM_2: 9132962298688091053
+      ChatGPT Image Aug 12, 2026, 05_11_38 PM_3: -3630997830176561339
+      ChatGPT Image Aug 12, 2026, 05_11_38 PM_4: -7457685850667298345
+      ChatGPT Image Aug 12, 2026, 05_11_38 PM_5: -3566598187236679773
+      ChatGPT Image Aug 12, 2026, 05_11_38 PM_6: -4764490795555195969
+      ChatGPT Image Aug 12, 2026, 05_11_38 PM_7: 4019415550483115673
+      ChatGPT Image Aug 12, 2026, 05_11_38 PM_8: -6936049214821994813
+      ChatGPT Image Aug 12, 2026, 05_11_38 PM_9: 4964221678807195566
+      bro_0: 1009449627
+      bro_1: -1323381855
+      bro_10: 164550286
+      bro_11: -465745351
+      bro_12: 2008823884
+      bro_13: -937941434
+      bro_14: -641006691
+      bro_15: 244321996
+      bro_16: 1758320071
+      bro_17: 649353307
+      bro_18: -274545761
+      bro_19: -1633438154
+      bro_2: -515370709
+      bro_3: 1815572184
+      bro_4: 613448993
+      bro_5: 1380560702
+      bro_6: 1286691168
+      bro_7: 1578200506
+      bro_8: 2081390875
+      bro_9: -2099217055
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

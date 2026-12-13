@@ -4,7 +4,7 @@ using UnityEngine.InputSystem;
 public class PlayerMovement : MonoBehaviour
 {
     [Header("Movement Settings")]
-    public float moveSpeed = 3f;
+    public float moveSpeed = 5f;
     public float jumpForce = 10f;
 
     [Header("Double Jump")]
@@ -15,6 +15,8 @@ public class PlayerMovement : MonoBehaviour
     public float groundCheckRadius = 0.2f;
     public LayerMask groundLayer;
 
+    public event System.Action OnJumped;
+
     private Rigidbody2D rb;
     private Animator animator;
 
@@ -24,87 +26,128 @@ public class PlayerMovement : MonoBehaviour
     {
         rb = GetComponent<Rigidbody2D>();
         animator = GetComponent<Animator>();
+
+        if (groundCheck == null)
+        {
+            // Auto-find child named groundCheck if unassigned
+            Transform found = transform.Find("groundCheck");
+            if (found != null) groundCheck = found;
+        }
     }
 
     private void Update()
     {
         // -------------------------
-        // MOVEMENT
+        // MOVEMENT INPUT (New + Legacy Support)
         // -------------------------
-
         float moveInput = 0f;
 
-        if (Keyboard.current.aKey.isPressed ||
-            Keyboard.current.leftArrowKey.isPressed)
+        // 1. New Input System Keyboard
+        if (Keyboard.current != null)
         {
-            moveInput = -1f;
+            if (Keyboard.current.aKey.isPressed || Keyboard.current.leftArrowKey.isPressed)
+            {
+                moveInput = -1f;
+            }
+            else if (Keyboard.current.dKey.isPressed || Keyboard.current.rightArrowKey.isPressed)
+            {
+                moveInput = 1f;
+            }
         }
 
-        if (Keyboard.current.dKey.isPressed ||
-            Keyboard.current.rightArrowKey.isPressed)
+        // 2. Fallback to Legacy Input (if enabled in project)
+        if (Mathf.Approximately(moveInput, 0f))
         {
-            moveInput = 1f;
+            try
+            {
+                float h = Input.GetAxisRaw("Horizontal");
+                if (Mathf.Abs(h) > 0.1f)
+                {
+                    moveInput = Mathf.Sign(h);
+                }
+            }
+            catch
+            {
+                // Old input system disabled; ignored
+            }
         }
 
-        rb.linearVelocity = new Vector2(
-            moveInput * moveSpeed,
-            rb.linearVelocity.y
-        );
+        // -------------------------
+        // VELOCITY
+        // -------------------------
+        if (rb != null)
+        {
+            rb.linearVelocity = new Vector2(
+                moveInput * moveSpeed,
+                rb.linearVelocity.y
+            );
+        }
 
         // -------------------------
-        // WALK ANIMATION
+        // ANIMATION SPEED
         // -------------------------
-
-        animator.SetFloat(
-            "Speed",
-            Mathf.Abs(moveInput)
-        );
+        if (animator != null)
+        {
+            animator.SetFloat("Speed", Mathf.Abs(moveInput));
+        }
 
         // -------------------------
         // PLAYER FLIP
         // -------------------------
-
-        if (moveInput > 0)
+        if (moveInput > 0f)
         {
-            transform.localScale = new Vector3(
-                1f,
-                1f,
-                1f
-            );
+            transform.localScale = new Vector3(1f, 1f, 1f);
         }
-        else if (moveInput < 0)
+        else if (moveInput < 0f)
         {
-            transform.localScale = new Vector3(
-                -1f,
-                1f,
-                1f
-            );
+            transform.localScale = new Vector3(-1f, 1f, 1f);
         }
 
         // -------------------------
         // RESET JUMPS WHEN GROUNDED
         // -------------------------
-
         if (IsGrounded())
         {
             jumpCount = 0;
         }
 
         // -------------------------
-        // DOUBLE JUMP
+        // JUMP (Space Key)
         // -------------------------
+        bool jumpPressed = false;
 
-        if (Keyboard.current.spaceKey.wasPressedThisFrame)
+        if (Keyboard.current != null && Keyboard.current.spaceKey.wasPressedThisFrame)
         {
-            if (jumpCount < maxJumps)
+            jumpPressed = true;
+        }
+
+        if (!jumpPressed)
+        {
+            try
             {
-                rb.linearVelocity = new Vector2(
-                    rb.linearVelocity.x,
-                    jumpForce
-                );
+                if (Input.GetButtonDown("Jump") || Input.GetKeyDown(KeyCode.Space))
+                {
+                    jumpPressed = true;
+                }
+            }
+            catch
+            {
+                // Old input system disabled; ignored
+            }
+        }
 
-                jumpCount++;
+        if (jumpPressed && jumpCount < maxJumps)
+        {
+            if (rb != null)
+            {
+                rb.linearVelocity = new Vector2(rb.linearVelocity.x, jumpForce);
+            }
 
+            jumpCount++;
+            OnJumped?.Invoke();
+
+            if (animator != null)
+            {
                 animator.SetTrigger("Jump");
             }
         }
@@ -113,13 +156,27 @@ public class PlayerMovement : MonoBehaviour
     // -------------------------
     // GROUND CHECK
     // -------------------------
-
     private bool IsGrounded()
     {
-        return Physics2D.OverlapCircle(
-            groundCheck.position,
-            groundCheckRadius,
-            groundLayer
-        );
+        if (groundCheck != null)
+        {
+            return Physics2D.OverlapCircle(
+                groundCheck.position,
+                groundCheckRadius,
+                groundLayer
+            );
+        }
+
+        // Fallback: check 0.5 units below center
+        return Physics2D.Raycast(transform.position, Vector2.down, 0.6f, groundLayer);
+    }
+
+    private void OnDrawGizmosSelected()
+    {
+        if (groundCheck != null)
+        {
+            Gizmos.color = Color.yellow;
+            Gizmos.DrawWireSphere(groundCheck.position, groundCheckRadius);
+        }
     }
 }
