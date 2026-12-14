@@ -42,6 +42,7 @@ public class PlayerDash : MonoBehaviour
     private float cooldownRemaining;
 
     public bool IsUnlocked => isUnlocked;
+    public bool IsDashing => isDashing;
     public float CooldownProgress => dashCooldown > 0f ? 1f - Mathf.Clamp01(cooldownRemaining / dashCooldown) : 1f;
 
     private void Awake()

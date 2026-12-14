@@ -46,6 +46,17 @@ public class PlayerAttack : MonoBehaviour
         return true;
     }
 
+    public void RestoreMana(float amount)
+    {
+        if (amount <= 0f || currentMana >= maxMana)
+        {
+            return;
+        }
+
+        currentMana = Mathf.Min(maxMana, currentMana + amount);
+        OnManaChanged?.Invoke(currentMana, maxMana);
+    }
+
     private void Awake()
     {
         currentMana = maxMana;

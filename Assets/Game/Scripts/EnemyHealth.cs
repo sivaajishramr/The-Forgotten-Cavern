@@ -17,6 +17,11 @@ public class EnemyHealth : MonoBehaviour, IDamageable
     [Header("Health Settings")]
     [SerializeField] private int maxHealth = 3;
 
+    [Header("Loot Drops")]
+    [SerializeField] private GameObject manaShardPrefab;
+    [SerializeField] private int minManaShards = 0;
+    [SerializeField] private int maxManaShards = 0;
+
     private int currentHealth;
     private SpriteRenderer spriteRenderer;
     private Color originalColor = Color.white;
@@ -44,6 +49,7 @@ public class EnemyHealth : MonoBehaviour, IDamageable
         if (currentHealth <= 0)
         {
             SpawnDissolveBurst();
+            DropManaShards();
             Destroy(gameObject);
             return;
         }
@@ -103,5 +109,27 @@ public class EnemyHealth : MonoBehaviour, IDamageable
 
         ps.Play();
         Destroy(burstGo, 1f);
+    }
+
+    private void DropManaShards()
+    {
+        if (manaShardPrefab == null || maxManaShards <= 0)
+        {
+            return;
+        }
+
+        int min = Mathf.Max(0, minManaShards);
+        int max = Mathf.Max(min, maxManaShards);
+        int count = Random.Range(min, max + 1);
+
+        for (int i = 0; i < count; i++)
+        {
+            Vector3 offset = new Vector3(Random.Range(-0.35f, 0.35f), 0.35f, 0f);
+            GameObject shard = Instantiate(manaShardPrefab, transform.position + offset, Quaternion.identity);
+            if (shard.TryGetComponent<Rigidbody2D>(out var shardRb))
+            {
+                shardRb.linearVelocity = new Vector2(Random.Range(-2.5f, 2.5f), Random.Range(3.5f, 5.5f));
+            }
+        }
     }
 }

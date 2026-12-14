@@ -1,0 +1,365 @@
+fileFormatVersion: 2
+guid: bc91c05bc7bd84b42a71bdbabdc44ffa
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -9132390830022859846
+    second: MossCrawler_Ambush_0
+  - first:
+      213: -4016867197414911847
+    second: MossCrawler_Ambush_1
+  - first:
+      213: 3534509828603252972
+    second: MossCrawler_Ambush_2
+  - first:
+      213: 2365744101564966904
+    second: MossCrawler_Ambush_3
+  - first:
+      213: -3236926202467524904
+    second: MossCrawler_Ambush_4
+  - first:
+      213: 1930377908712085774
+    second: MossCrawler_Ambush_5
+  - first:
+      213: 9024199064417945017
+    second: MossCrawler_Ambush_6
+  - first:
+      213: 3835193261123587443
+    second: MossCrawler_Ambush_7
+  - first:
+      213: 2021809370442135176
+    second: MossCrawler_Ambush_8
+  - first:
+      213: 7985708560914898608
+    second: MossCrawler_Ambush_9
+  - first:
+      213: 6121534895600340228
+    second: MossCrawler_Ambush_10
+  - first:
+      213: -1945313982207945166
+    second: MossCrawler_Ambush_11
+  - first:
+      213: -3635735232374461345
+    second: MossCrawler_Ambush_12
+  - first:
+      213: 7264378892064466620
+    second: MossCrawler_Ambush_13
+  - first:
+      213: -7099741465891608753
+    second: MossCrawler_Ambush_14
+  - first:
+      213: 1539900311649101313
+    second: MossCrawler_Ambush_15
+  - first:
+      213: 182667423462613997
+    second: MossCrawler_Ambush_16
+  - first:
+      213: -4273556032092883499
+    second: MossCrawler_Ambush_17
+  - first:
+      213: 1027913557118250220
+    second: MossCrawler_Ambush_18
+  - first:
+      213: 3580604206243880432
+    second: MossCrawler_Ambush_19
+  - first:
+      213: -7464143585060244531
+    second: MossCrawler_Ambush_20
+  - first:
+      213: -8154520789755895698
+    second: MossCrawler_Ambush_21
+  - first:
+      213: 7425604776472574106
+    second: MossCrawler_Ambush_22
+  - first:
+      213: 93366807518667638
+    second: MossCrawler_Ambush_23
+  - first:
+      213: -3324098741995265741
+    second: MossCrawler_Ambush_24
+  - first:
+      213: 5811654086931152816
+    second: MossCrawler_Ambush_25
+  - first:
+      213: -5310556948059505104
+    second: MossCrawler_Ambush_26
+  - first:
+      213: -3571087300339942472
+    second: MossCrawler_Ambush_27
+  - first:
+      213: -5759269791212933207
+    second: MossCrawler_Ambush_28
+  - first:
+      213: 3773796924007235647
+    second: MossCrawler_Ambush_29
+  - first:
+      213: 7125314484181827393
+    second: MossCrawler_Ambush_30
+  - first:
+      213: 4251245560432073786
+    second: MossCrawler_Ambush_31
+  - first:
+      213: 2247365626247825703
+    second: MossCrawler_Ambush_32
+  - first:
+      213: 3144229630092386101
+    second: MossCrawler_Ambush_33
+  - first:
+      213: -2074987805283211962
+    second: MossCrawler_Ambush_34
+  - first:
+      213: 8768557683387328198
+    second: MossCrawler_Ambush_35
+  - first:
+      213: 7880788570421552122
+    second: MossCrawler_Ambush_36
+  - first:
+      213: -6554591013211151149
+    second: MossCrawler_Ambush_37
+  - first:
+      213: 3091486143684343886
+    second: MossCrawler_Ambush_38
+  - first:
+      213: -5403609606313151220
+    second: MossCrawler_Ambush_39
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 1
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: MossCrawler_Ambush_4
+      rect:
+        serializedVersion: 2
+        x: 0
+        y: 510
+        width: 603
+        height: 510
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 8ded4c1d4c02413d0800000000000000
+      internalID: -3236926202467524904
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MossCrawler_Ambush_5
+      rect:
+        serializedVersion: 2
+        x: 652
+        y: 510
+        width: 599
+        height: 510
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: e099b0bfa741aca10800000000000000
+      internalID: 1930377908712085774
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MossCrawler_Ambush_6
+      rect:
+        serializedVersion: 2
+        x: 1304
+        y: 510
+        width: 671
+        height: 510
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 9b54b01ac356c3d70800000000000000
+      internalID: 9024199064417945017
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MossCrawler_Ambush_7
+      rect:
+        serializedVersion: 2
+        x: 2008
+        y: 510
+        width: 712
+        height: 510
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: -1
+      bones: []
+      spriteID: 37d4e3683f7593530800000000000000
+      internalID: 3835193261123587443
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 8dde161b97b9a174fbffba3e8f4e02a0
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries:
+      - key: SpriteEditor.SliceSettings
+        value: '{"sliceOnImport":false,"gridCellCount":{"x":4.0,"y":3.0},"gridSpriteSize":{"x":680.0,"y":510.0},"gridSpriteOffset":{"x":0.0,"y":0.0},"gridSpritePadding":{"x":0.0,"y":0.0},"pivot":{"x":0.5,"y":0.0},"pivotPixels":{"x":0.0,"y":0.0},"autoSlicingMethod":0,"spriteAlignment":7,"pivotUnitMode":0,"slicingType":2,"keepEmptyRects":false,"isAlternate":false}'
+    nameFileIdTable:
+      MossCrawler_Ambush_0: -9132390830022859846
+      MossCrawler_Ambush_1: -4016867197414911847
+      MossCrawler_Ambush_10: 6121534895600340228
+      MossCrawler_Ambush_11: -1945313982207945166
+      MossCrawler_Ambush_2: 3534509828603252972
+      MossCrawler_Ambush_3: 2365744101564966904
+      MossCrawler_Ambush_4: -3236926202467524904
+      MossCrawler_Ambush_5: 1930377908712085774
+      MossCrawler_Ambush_6: 9024199064417945017
+      MossCrawler_Ambush_7: 3835193261123587443
+      MossCrawler_Ambush_8: 2021809370442135176
+      MossCrawler_Ambush_9: 7985708560914898608
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
