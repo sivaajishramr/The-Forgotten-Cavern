@@ -81,9 +81,9 @@ SpriteRenderer:
   m_GlobalIlluminationMeshLod: 0
   m_SortingLayerID: 0
   m_SortingLayer: 0
-  m_SortingOrder: 4
+  m_SortingOrder: -10
   m_MaskInteraction: 0
-  m_Sprite: {fileID: -8386118346549650085, guid: ff4b250d65f9f874e8961a6e14a637c0, type: 3}
+  m_Sprite: {fileID: -5572406340108410168, guid: b70ed93002008e240be76b2b307a867f, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -127,7 +127,7 @@ CircleCollider2D:
   m_UsedByEffector: 0
   m_CompositeOperation: 0
   m_CompositeOrder: 0
-  m_Offset: {x: 0, y: 0}
+  m_Offset: {x: 0.15, y: -3.8}
   m_Radius: 2.4285715
 --- !u!114 &1547375259722698022
 MonoBehaviour:

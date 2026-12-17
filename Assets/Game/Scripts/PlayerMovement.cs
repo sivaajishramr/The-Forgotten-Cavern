@@ -112,11 +112,12 @@ public class PlayerMovement : MonoBehaviour
         }
 
         // -------------------------
-        // JUMP (Space Key)
+        // JUMP (Space or W Key)
         // -------------------------
         bool jumpPressed = false;
 
-        if (Keyboard.current != null && Keyboard.current.spaceKey.wasPressedThisFrame)
+        if (Keyboard.current != null &&
+            (Keyboard.current.spaceKey.wasPressedThisFrame || Keyboard.current.wKey.wasPressedThisFrame))
         {
             jumpPressed = true;
         }
@@ -125,7 +126,7 @@ public class PlayerMovement : MonoBehaviour
         {
             try
             {
-                if (Input.GetButtonDown("Jump") || Input.GetKeyDown(KeyCode.Space))
+                if (Input.GetButtonDown("Jump") || Input.GetKeyDown(KeyCode.Space) || Input.GetKeyDown(KeyCode.W))
                 {
                     jumpPressed = true;
                 }
