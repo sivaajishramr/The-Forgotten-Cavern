@@ -148,7 +148,10 @@ public class PlayerHealth : MonoBehaviour
         respawnPoint = pos;
     }
 
-    private void RespawnAtCheckpoint()
+    /// <summary>
+    /// Respawns the player at the last activated checkpoint and restores full health.
+    /// </summary>
+    public void RespawnAtCheckpoint()
     {
         if (flashCoroutine != null)
         {
