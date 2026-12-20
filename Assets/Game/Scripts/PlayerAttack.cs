@@ -206,6 +206,15 @@ public class PlayerAttack : MonoBehaviour
                     enemyRb.linearVelocity = new Vector2(facingDir * meleeKnockbackX, Mathf.Max(enemyRb.linearVelocity.y, meleeKnockbackY));
                 }
             }
+            else if (enemyHealth == null)
+            {
+                IDamageable damageable = hit.GetComponentInParent<IDamageable>();
+                if (damageable != null)
+                {
+                    damageable.TakeDamage(meleeDamage);
+                    hitAny = true;
+                }
+            }
         }
 
         if (hitAny)

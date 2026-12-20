@@ -9,10 +9,11 @@ public class PlayerMovement : MonoBehaviour
 
     [Header("Double Jump")]
     public int maxJumps = 2;
+    public float jumpCooldown = 0.1f;
 
     [Header("Ground Check")]
     public Transform groundCheck;
-    public float groundCheckRadius = 0.2f;
+    public Vector2 groundCheckSize = new Vector2(0.32f, 0.12f);
     public LayerMask groundLayer;
 
     public event System.Action OnJumped;
@@ -21,6 +22,7 @@ public class PlayerMovement : MonoBehaviour
     private Animator animator;
 
     private int jumpCount = 0;
+    private float jumpCooldownTimer = 0f;
 
     private void Awake()
     {
@@ -106,7 +108,14 @@ public class PlayerMovement : MonoBehaviour
         // -------------------------
         // RESET JUMPS WHEN GROUNDED
         // -------------------------
-        if (IsGrounded())
+        if (jumpCooldownTimer > 0f)
+        {
+            jumpCooldownTimer -= Time.deltaTime;
+        }
+
+        // Prevent immediate ground-reset right after jumping or while still moving upward
+        bool canResetJumps = jumpCooldownTimer <= 0f && (rb == null || rb.linearVelocity.y <= 0.05f);
+        if (canResetJumps && IsGrounded())
         {
             jumpCount = 0;
         }
@@ -145,6 +154,7 @@ public class PlayerMovement : MonoBehaviour
             }
 
             jumpCount++;
+            jumpCooldownTimer = jumpCooldown;
             OnJumped?.Invoke();
 
             if (animator != null)
@@ -161,14 +171,15 @@ public class PlayerMovement : MonoBehaviour
     {
         if (groundCheck != null)
         {
-            return Physics2D.OverlapCircle(
+            return Physics2D.OverlapBox(
                 groundCheck.position,
-                groundCheckRadius,
+                groundCheckSize,
+                0f,
                 groundLayer
             );
         }
 
-        // Fallback: check 0.5 units below center
+        // Fallback: check 0.6 units below center
         return Physics2D.Raycast(transform.position, Vector2.down, 0.6f, groundLayer);
     }
 
@@ -177,7 +188,7 @@ public class PlayerMovement : MonoBehaviour
         if (groundCheck != null)
         {
             Gizmos.color = Color.yellow;
-            Gizmos.DrawWireSphere(groundCheck.position, groundCheckRadius);
+            Gizmos.DrawWireCube(groundCheck.position, groundCheckSize);
         }
     }
 }
