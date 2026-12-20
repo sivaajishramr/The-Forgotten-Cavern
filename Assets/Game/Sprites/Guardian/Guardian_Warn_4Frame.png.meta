@@ -90,7 +90,7 @@ TextureImporter:
   platformSettings:
   - serializedVersion: 4
     buildTarget: DefaultTexturePlatform
-    maxTextureSize: 2048
+    maxTextureSize: 4096
     resizeAlgorithm: 0
     textureFormat: -1
     textureCompression: 1
@@ -147,20 +147,20 @@ TextureImporter:
       name: Guardian_Warn_4Frame_0
       rect:
         serializedVersion: 2
-        x: 80
-        y: 57
-        width: 672
-        height: 854
+        x: 75
+        y: 53
+        width: 650
+        height: 861
       alignment: 7
       pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 5d43b7489d09f64c0800000000000000
-      internalID: -4292052655955823403
+      spriteID: dfd0e4cce24be28428527feb283d0805
+      internalID: 8420925144735784425
       vertices: []
       indices: 
       edges: []
@@ -169,20 +169,20 @@ TextureImporter:
       name: Guardian_Warn_4Frame_1
       rect:
         serializedVersion: 2
-        x: 858
-        y: 57
-        width: 659
-        height: 853
+        x: 854
+        y: 53
+        width: 646
+        height: 861
       alignment: 7
       pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: c54312aaf481f8240800000000000000
-      internalID: 4796078858608653404
+      spriteID: d492713f113d43b43a1f62cd1bdd8e05
+      internalID: -4292052655955823403
       vertices: []
       indices: 
       edges: []
@@ -191,20 +191,20 @@ TextureImporter:
       name: Guardian_Warn_4Frame_2
       rect:
         serializedVersion: 2
-        x: 1626
-        y: 57
-        width: 655
-        height: 853
+        x: 1623
+        y: 53
+        width: 644
+        height: 861
       alignment: 7
       pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 86fb2a9c81c7c7c80800000000000000
-      internalID: -8323641565383573656
+      spriteID: f7bc64069f6a4cb41b08776c64eb0a30
+      internalID: 4796078858608653404
       vertices: []
       indices: 
       edges: []
@@ -213,20 +213,20 @@ TextureImporter:
       name: Guardian_Warn_4Frame_3
       rect:
         serializedVersion: 2
-        x: 2388
-        y: 56
-        width: 675
-        height: 853
+        x: 2385
+        y: 53
+        width: 647
+        height: 861
       alignment: 7
       pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 9a7a01d551cf6c4b0800000000000000
-      internalID: -5420367932807927895
+      spriteID: 45fb8690f2217bb4e9a5f337e94912db
+      internalID: -8323641565383573656
       vertices: []
       indices: 
       edges: []

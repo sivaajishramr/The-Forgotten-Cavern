@@ -28,7 +28,7 @@ public class ManipulatedGuardian : MonoBehaviour, IDamageable
     [SerializeField] private float attackRange = 2.2f;
     [SerializeField] private float stopDistance = 1.6f;
     [SerializeField] private float attackCooldown = 1.5f;
-    [SerializeField] private float transformDuration = 0.55f;
+    [SerializeField] private float transformDuration = 0.50f;
     [SerializeField] private float hitFlashDuration = 0.08f;
     [SerializeField] private float knockbackResistance = 0.85f;
     [SerializeField] private Color hitFlashColor = new Color(0.6f, 0.95f, 1f, 1f);
@@ -128,7 +128,7 @@ public class ManipulatedGuardian : MonoBehaviour, IDamageable
 
         if (combatHitbox != null)
         {
-            combatHitbox.enabled = false;
+            combatHitbox.enabled = true;
         }
 
         if (attackHitboxObject != null)
@@ -205,8 +205,9 @@ public class ManipulatedGuardian : MonoBehaviour, IDamageable
         float dx = playerTransform.position.x - transform.position.x;
         if (Mathf.Abs(dx) > 0.05f)
         {
+            // Guardian sprite artwork faces LEFT by default: positive scale = facing left, negative scale = facing right
             Vector3 s = transform.localScale;
-            s.x = Mathf.Abs(s.x) * (dx < 0f ? -1f : 1f);
+            s.x = Mathf.Abs(s.x) * (dx < 0f ? 1f : -1f);
             transform.localScale = s;
         }
     }
@@ -358,19 +359,19 @@ public class ManipulatedGuardian : MonoBehaviour, IDamageable
         // Frame 0 wind-up (0.35s) + Frame 1 overhead swing (0.10s)
         yield return new WaitForSeconds(0.45f);
 
-        // Frame 2 ground slam impact (0.15s)
+        // Frame 2 ground slam impact (0.45s - 0.62s)
         if (attackHitboxObject != null)
         {
             attackHitboxObject.SetActive(true);
         }
-        yield return new WaitForSeconds(0.15f);
+        yield return new WaitForSeconds(0.17f);
         if (attackHitboxObject != null)
         {
             attackHitboxObject.SetActive(false);
         }
 
-        // Frame 3 recovery (0.25s)
-        yield return new WaitForSeconds(0.25f);
+        // Frame 3 recovery (0.62s - 0.85s)
+        yield return new WaitForSeconds(0.23f);
 
         isAttacking = false;
         attackCooldownTimer = attackCooldown;

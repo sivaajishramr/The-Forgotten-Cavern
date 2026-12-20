@@ -69,7 +69,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 80.84
+  spritePixelsToUnits: 80.55
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -90,7 +90,7 @@ TextureImporter:
   platformSettings:
   - serializedVersion: 4
     buildTarget: DefaultTexturePlatform
-    maxTextureSize: 2048
+    maxTextureSize: 4096
     resizeAlgorithm: 0
     textureFormat: -1
     textureCompression: 1
@@ -147,19 +147,19 @@ TextureImporter:
       name: Guardian_Plead_4Frame_0
       rect:
         serializedVersion: 2
-        x: 28
-        y: 295
-        width: 514
-        height: 686
+        x: 24
+        y: 291
+        width: 535
+        height: 695
       alignment: 7
       pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 4519c7b3a5cc7a8b0800000000000000
+      spriteID: 954bac92c4aa9844bb36278a6a3ebf15
       internalID: -5140915761702989484
       vertices: []
       indices: 
@@ -169,19 +169,19 @@ TextureImporter:
       name: Guardian_Plead_4Frame_1
       rect:
         serializedVersion: 2
-        x: 556
-        y: 297
-        width: 538
-        height: 682
+        x: 563
+        y: 293
+        width: 544
+        height: 690
       alignment: 7
       pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 6496a567f55da9ea0800000000000000
+      spriteID: 374ed9723123b1a4f856ba2a429e4fb4
       internalID: -5865140958712403642
       vertices: []
       indices: 
@@ -191,19 +191,19 @@ TextureImporter:
       name: Guardian_Plead_4Frame_2
       rect:
         serializedVersion: 2
-        x: 1112
-        y: 296
-        width: 517
-        height: 686
+        x: 1110
+        y: 291
+        width: 534
+        height: 694
       alignment: 7
       pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 84aa44af9c71c0560800000000000000
+      spriteID: 5535cc0964498a84d82c0df770ea6d0d
       internalID: 7281220853805918792
       vertices: []
       indices: 
@@ -213,19 +213,19 @@ TextureImporter:
       name: Guardian_Plead_4Frame_3
       rect:
         serializedVersion: 2
-        x: 1660
-        y: 296
-        width: 559
-        height: 705
+        x: 1658
+        y: 291
+        width: 536
+        height: 695
       alignment: 7
       pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 9621b04af471baaf0800000000000000
+      spriteID: 6e644e923d1679246ac2603665b5f505
       internalID: -384187712388001175
       vertices: []
       indices: 

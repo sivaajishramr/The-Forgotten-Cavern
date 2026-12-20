@@ -66,7 +66,7 @@ TextureImporter:
   spriteMeshType: 1
   alignment: 0
   spritePivot: {x: 0.5, y: 0.5}
-  spritePixelsToUnits: 101.7
+  spritePixelsToUnits: 101.6
   spriteBorder: {x: 0, y: 0, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -87,7 +87,7 @@ TextureImporter:
   platformSettings:
   - serializedVersion: 4
     buildTarget: DefaultTexturePlatform
-    maxTextureSize: 2048
+    maxTextureSize: 4096
     resizeAlgorithm: 0
     textureFormat: -1
     textureCompression: 1
@@ -145,18 +145,18 @@ TextureImporter:
       rect:
         serializedVersion: 2
         x: 0
-        y: 72
-        width: 828
-        height: 875
+        y: 70
+        width: 798
+        height: 879
       alignment: 7
       pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 46678d6da6a7aa0c0800000000000000
+      spriteID: db3c558d697ed084eb05df1a341de6a8
       internalID: -4563700673096944028
       vertices: []
       indices: 
@@ -166,19 +166,19 @@ TextureImporter:
       name: Guardian_Walk_4Frame_1
       rect:
         serializedVersion: 2
-        x: 826
-        y: 74
-        width: 812
-        height: 858
+        x: 825
+        y: 70
+        width: 787
+        height: 867
       alignment: 7
       pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 1ec8bcb255c758490800000000000000
+      spriteID: 405aeba7fc6ea914897b203bb577c6c8
       internalID: -7744647278944875295
       vertices: []
       indices: 
@@ -188,19 +188,19 @@ TextureImporter:
       name: Guardian_Walk_4Frame_2
       rect:
         serializedVersion: 2
-        x: 1642
-        y: 74
-        width: 819
-        height: 873
+        x: 1640
+        y: 70
+        width: 794
+        height: 880
       alignment: 7
       pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 4f878cb2cd9492c10800000000000000
+      spriteID: 9af74fda9cce6974b976c566a20acba8
       internalID: 2029234317083310324
       vertices: []
       indices: 
@@ -210,20 +210,20 @@ TextureImporter:
       name: Guardian_Walk_4Frame_3
       rect:
         serializedVersion: 2
-        x: 2474
-        y: 73
-        width: 801
-        height: 865
+        x: 2471
+        y: 69
+        width: 781
+        height: 873
       alignment: 7
       pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: 316d9de2d15c87020800000000000000
-      internalID: 2339836735549724179
+      spriteID: 18846a345758aa146ad83b9a1d2c8014
+      internalID: -878658915686686722
       vertices: []
       indices: 
       edges: []

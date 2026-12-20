@@ -52,12 +52,12 @@ TextureImporter:
   nPOTScale: 0
   lightmap: 0
   compressionQuality: 50
-  spriteMode: 1
+  spriteMode: 2
   spriteExtrude: 1
   spriteMeshType: 1
   alignment: 7
   spritePivot: {x: 0.5, y: 0}
-  spritePixelsToUnits: 240.02
+  spritePixelsToUnits: 198.37
   spriteBorder: {x: 0, y: 180, z: 0, w: 0}
   spriteGenerateFallbackPhysicsShape: 1
   alphaUsage: 1
@@ -132,23 +132,23 @@ TextureImporter:
     serializedVersion: 2
     sprites:
     - serializedVersion: 2
-      name: Guardian_Transform_2_0
+      name: Guardian_Transform_2
       rect:
         serializedVersion: 2
-        x: 0
-        y: 193
-        width: 1728
-        height: 1914
-      alignment: 0
-      pivot: {x: 0.5, y: 0.5}
+        x: 8
+        y: 168
+        width: 1492
+        height: 1708
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
       border: {x: 0, y: 0, z: 0, w: 0}
       customData: 
       outline: []
       physicsShape: []
-      tessellationDetail: -1
+      tessellationDetail: 0
       bones: []
-      spriteID: aa891390f0c13a620800000000000000
-      internalID: 2784099845549430954
+      spriteID: 112ee994a3ab60447be6867485c84e17
+      internalID: 2082583844
       vertices: []
       indices: 
       edges: []
@@ -167,6 +167,7 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
+      Guardian_Transform_2: 2082583844
       Guardian_Transform_2_0: 2784099845549430954
       Guardian_Transform_2_1: -8678767385253048479
       Guardian_Transform_2_2: 548617539219536344
