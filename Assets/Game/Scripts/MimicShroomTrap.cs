@@ -18,7 +18,9 @@ public class MimicShroomTrap : MonoBehaviour
 
     [Header("Timing")]
     [SerializeField] private float eatDelay = 0.35f;
-    [SerializeField] private float respawnWait = 0.75f;
+    [SerializeField] private float hitFlashDuration = 0.08f;
+    [SerializeField] private float respawnWait = 0.35f;
+    [SerializeField] private float rearmCooldown = 0.25f;
 
     [Header("Fallback")]
     [SerializeField] private string defaultCheckpointName = "Checkpoint_0";
@@ -40,6 +42,11 @@ public class MimicShroomTrap : MonoBehaviour
     private void OnTriggerEnter2D(Collider2D other)
     {
         if (isTriggered || !other.CompareTag("Player"))
+        {
+            return;
+        }
+
+        if (other.TryGetComponent<PlayerHealth>(out var playerHealth) && playerHealth.IsDead)
         {
             return;
         }
@@ -68,15 +75,27 @@ public class MimicShroomTrap : MonoBehaviour
         var playerHealth = player.GetComponent<PlayerHealth>();
         var playerAnimator = player.GetComponent<Animator>();
 
-        bool wasMovementEnabled = movement != null && movement.enabled;
-        bool wasDashEnabled = dash != null && dash.enabled;
-        bool wasGrappleEnabled = grapple != null && grapple.enabled;
-        bool wasAttackEnabled = attack != null && attack.enabled;
-
         // Wait until Frame 3/4 (~0.35s) when the maw lunges forward
         if (eatDelay > 0f)
         {
             yield return new WaitForSeconds(eatDelay);
+        }
+
+        if (playerHealth != null && playerHealth.IsDead)
+        {
+            animator.ResetTrigger(TriggerAmbushHash);
+            animator.Play(IdleStateHash, 0, 0f);
+            isTriggered = false;
+            yield break;
+        }
+
+        // Brief crisp flash on the player sprite right before hiding
+        if (playerSprite != null && hitFlashDuration > 0f)
+        {
+            Color prevColor = playerSprite.color;
+            playerSprite.color = Color.white;
+            yield return new WaitForSecondsRealtime(hitFlashDuration);
+            playerSprite.color = prevColor;
         }
 
         if (movement != null) movement.enabled = false;
@@ -92,23 +111,39 @@ public class MimicShroomTrap : MonoBehaviour
             sporeParticles.Play();
         }
 
-        // Wait ~0.75s while Chomp & Settle finish, then respawn at active checkpoint
+        // Brief pause while Chomp finishes, then run shared Death -> Shake -> Fade -> Respawn -> Fade In
         if (respawnWait > 0f)
         {
             yield return new WaitForSeconds(respawnWait);
         }
 
-        RespawnPlayer(player, playerHealth, rb);
+        if (playerHealth != null)
+        {
+            playerHealth.TriggerDeathSequence();
+            while (playerHealth.IsDead)
+            {
+                yield return null;
+            }
+        }
+        else
+        {
+            RespawnPlayer(player, null, rb);
+            if (playerSprite != null) playerSprite.enabled = true;
+            if (movement != null) movement.enabled = true;
+            if (dash != null) dash.enabled = true;
+            if (grapple != null) grapple.enabled = true;
+            if (attack != null) attack.enabled = true;
+        }
 
-        if (playerSprite != null) playerSprite.enabled = true;
-        if (movement != null) movement.enabled = wasMovementEnabled;
-        if (dash != null) dash.enabled = wasDashEnabled;
-        if (grapple != null) grapple.enabled = wasGrappleEnabled;
-        if (attack != null) attack.enabled = wasAttackEnabled;
-
-        // Reset trap back to Disguised state (Frame 0)
+        // Reset trap back to Disguised state (Frame 0) after short cooldown
         animator.ResetTrigger(TriggerAmbushHash);
         animator.Play(IdleStateHash, 0, 0f);
+
+        if (rearmCooldown > 0f)
+        {
+            yield return new WaitForSeconds(rearmCooldown);
+        }
+
         isTriggered = false;
     }
 

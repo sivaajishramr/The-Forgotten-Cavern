@@ -40,6 +40,7 @@ public class PlayerGrapple : MonoBehaviour
     private CapsuleCollider2D capsuleCol;
     private PlayerMovement playerMovement;
     private PlayerAttack playerAttack;
+    private Camera cachedMainCamera;
     private CameraFollow cameraFollow;
     private AudioSource audioSource;
     private AudioClip thwipClip;
@@ -63,6 +64,7 @@ public class PlayerGrapple : MonoBehaviour
     private GrappleHook activeHook;
 
     public bool IsUnlocked => isUnlocked;
+    public bool IsGrappling => isGrappling;
 
     private void Awake()
     {
@@ -70,7 +72,8 @@ public class PlayerGrapple : MonoBehaviour
         capsuleCol = GetComponent<CapsuleCollider2D>();
         playerMovement = GetComponent<PlayerMovement>();
         playerAttack = GetComponent<PlayerAttack>();
-        cameraFollow = Camera.main != null ? Camera.main.GetComponent<CameraFollow>() : null;
+        cachedMainCamera = Camera.main;
+        cameraFollow = cachedMainCamera != null ? cachedMainCamera.GetComponent<CameraFollow>() : null;
 
         if (grappleHookLayer.value == 0)
         {
@@ -513,7 +516,7 @@ public class PlayerGrapple : MonoBehaviour
             return null;
         }
 
-        Camera cam = Camera.main;
+        Camera cam = cachedMainCamera != null ? cachedMainCamera : (cachedMainCamera = Camera.main);
         bool hasMouse = cam != null && Mouse.current != null;
         Vector2 mouseWorld = Vector2.zero;
         if (hasMouse)
@@ -579,27 +582,21 @@ public class PlayerGrapple : MonoBehaviour
         if (Mouse.current != null && Mouse.current.middleButton.wasPressedThisFrame) return true;
         if (Keyboard.current != null && Keyboard.current.eKey.wasPressedThisFrame) return true;
 
-        try
-        {
-            return Input.GetMouseButtonDown(2) || Input.GetKeyDown(KeyCode.E);
-        }
-        catch
-        {
-            return false;
-        }
+#if ENABLE_LEGACY_INPUT_MANAGER
+        return Input.GetMouseButtonDown(2) || Input.GetKeyDown(KeyCode.E);
+#else
+        return false;
+#endif
     }
 
     private bool IsJumpPressed()
     {
         if (Keyboard.current != null && Keyboard.current.spaceKey.wasPressedThisFrame) return true;
 
-        try
-        {
-            return Input.GetButtonDown("Jump") || Input.GetKeyDown(KeyCode.Space);
-        }
-        catch
-        {
-            return false;
-        }
+#if ENABLE_LEGACY_INPUT_MANAGER
+        return Input.GetButtonDown("Jump") || Input.GetKeyDown(KeyCode.Space);
+#else
+        return false;
+#endif
     }
 }

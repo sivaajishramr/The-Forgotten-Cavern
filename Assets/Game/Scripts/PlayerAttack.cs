@@ -206,15 +206,6 @@ public class PlayerAttack : MonoBehaviour
                     enemyRb.linearVelocity = new Vector2(facingDir * meleeKnockbackX, Mathf.Max(enemyRb.linearVelocity.y, meleeKnockbackY));
                 }
             }
-            else if (enemyHealth == null)
-            {
-                IDamageable damageable = hit.GetComponentInParent<IDamageable>();
-                if (damageable != null)
-                {
-                    damageable.TakeDamage(meleeDamage);
-                    hitAny = true;
-                }
-            }
         }
 
         if (hitAny)
@@ -492,17 +483,12 @@ public class PlayerAttack : MonoBehaviour
             return true;
         }
 
-        try
+#if ENABLE_LEGACY_INPUT_MANAGER
+        if (Input.GetMouseButtonDown(0))
         {
-            if (Input.GetMouseButtonDown(0))
-            {
-                return true;
-            }
+            return true;
         }
-        catch
-        {
-            // Legacy Input disabled
-        }
+#endif
 
         return false;
     }
@@ -514,17 +500,12 @@ public class PlayerAttack : MonoBehaviour
             return true;
         }
 
-        try
+#if ENABLE_LEGACY_INPUT_MANAGER
+        if (Input.GetKeyDown(KeyCode.F))
         {
-            if (Input.GetKeyDown(KeyCode.F))
-            {
-                return true;
-            }
+            return true;
         }
-        catch
-        {
-            // Legacy Input disabled
-        }
+#endif
 
         return false;
     }

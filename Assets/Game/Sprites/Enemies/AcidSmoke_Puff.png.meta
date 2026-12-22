@@ -1,0 +1,290 @@
+fileFormatVersion: 2
+guid: 03edd650a8783764faf4011a8df255f6
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5035352440131114509
+    second: AcidSmoke_Puff_0
+  - first:
+      213: -887867251843220567
+    second: AcidSmoke_Puff_1
+  - first:
+      213: 3904385460401354632
+    second: AcidSmoke_Puff_2
+  - first:
+      213: -8771513248605902507
+    second: AcidSmoke_Puff_3
+  - first:
+      213: -921616517260465557
+    second: AcidSmoke_Puff_4
+  - first:
+      213: 3990389591846662654
+    second: AcidSmoke_Puff_5
+  - first:
+      213: -5875533085520465316
+    second: AcidSmoke_Puff_6
+  - first:
+      213: -5275374039422614509
+    second: AcidSmoke_Puff_7
+  - first:
+      213: 8987981036109691791
+    second: AcidSmoke_Puff_8
+  - first:
+      213: 32136817447767870
+    second: AcidSmoke_Puff_9
+  - first:
+      213: -5539814195258138878
+    second: AcidSmoke_Puff_10
+  - first:
+      213: -7182107186127262067
+    second: AcidSmoke_Puff_11
+  - first:
+      213: 9038246999980694154
+    second: AcidSmoke_Puff_12
+  - first:
+      213: -4253630460265827960
+    second: AcidSmoke_Puff_13
+  - first:
+      213: -2646291457710164724
+    second: AcidSmoke_Puff_14
+  - first:
+      213: 2340181440858722053
+    second: AcidSmoke_Puff_15
+  - first:
+      213: 8677506539794884216
+    second: AcidSmoke_Puff_16
+  - first:
+      213: -6571171079270303084
+    second: AcidSmoke_Puff_17
+  - first:
+      213: -7270883559499076544
+    second: AcidSmoke_Puff_18
+  - first:
+      213: -3216534406055871179
+    second: AcidSmoke_Puff_19
+  - first:
+      213: -7458124253229994918
+    second: AcidSmoke_Puff_20
+  - first:
+      213: -854509405453861818
+    second: AcidSmoke_Puff_21
+  - first:
+      213: 1670529203677386832
+    second: AcidSmoke_Puff_22
+  - first:
+      213: 7998497743138266249
+    second: AcidSmoke_Puff_23
+  - first:
+      213: -2698812671084414820
+    second: AcidSmoke_Puff_24
+  - first:
+      213: 3362087057322206739
+    second: AcidSmoke_Puff_25
+  - first:
+      213: 2791143468813056608
+    second: AcidSmoke_Puff_26
+  - first:
+      213: 2573043076224831664
+    second: AcidSmoke_Puff_27
+  - first:
+      213: 3648889679307139258
+    second: AcidSmoke_Puff_28
+  - first:
+      213: -6513702953310627082
+    second: AcidSmoke_Puff_29
+  - first:
+      213: -4337680751072880350
+    second: AcidSmoke_Puff_30
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 100
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 1024
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 80
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: AcidSmoke_Puff_Clean
+      rect:
+        serializedVersion: 2
+        x: 76.79999
+        y: 76.79999
+        width: 870.4
+        height: 870.4
+      alignment: 0
+      pivot: {x: 0.5, y: 0.5}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a6f524ce8afdad04d9cc32f21abd5acf
+      internalID: 1515510130
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 2ac177775bdecbe45909624f9fa95e9b
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      AcidSmoke_Puff_0: 5035352440131114509
+      AcidSmoke_Puff_1: -887867251843220567
+      AcidSmoke_Puff_10: -5539814195258138878
+      AcidSmoke_Puff_11: -7182107186127262067
+      AcidSmoke_Puff_12: 9038246999980694154
+      AcidSmoke_Puff_13: -4253630460265827960
+      AcidSmoke_Puff_14: -2646291457710164724
+      AcidSmoke_Puff_15: 2340181440858722053
+      AcidSmoke_Puff_16: 8677506539794884216
+      AcidSmoke_Puff_17: -6571171079270303084
+      AcidSmoke_Puff_18: -7270883559499076544
+      AcidSmoke_Puff_19: -3216534406055871179
+      AcidSmoke_Puff_2: 3904385460401354632
+      AcidSmoke_Puff_20: -7458124253229994918
+      AcidSmoke_Puff_21: -854509405453861818
+      AcidSmoke_Puff_22: 1670529203677386832
+      AcidSmoke_Puff_23: 7998497743138266249
+      AcidSmoke_Puff_24: -2698812671084414820
+      AcidSmoke_Puff_25: 3362087057322206739
+      AcidSmoke_Puff_26: 2791143468813056608
+      AcidSmoke_Puff_27: 2573043076224831664
+      AcidSmoke_Puff_28: 3648889679307139258
+      AcidSmoke_Puff_29: -6513702953310627082
+      AcidSmoke_Puff_3: -8771513248605902507
+      AcidSmoke_Puff_30: -4337680751072880350
+      AcidSmoke_Puff_4: -921616517260465557
+      AcidSmoke_Puff_5: 3990389591846662654
+      AcidSmoke_Puff_6: -5875533085520465316
+      AcidSmoke_Puff_7: -5275374039422614509
+      AcidSmoke_Puff_8: 8987981036109691791
+      AcidSmoke_Puff_9: 32136817447767870
+      AcidSmoke_Puff_Clean: 1515510130
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

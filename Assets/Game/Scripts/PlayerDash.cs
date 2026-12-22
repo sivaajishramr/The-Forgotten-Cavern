@@ -257,20 +257,15 @@ public class PlayerDash : MonoBehaviour
             return true;
         }
 
-        try
+#if ENABLE_LEGACY_INPUT_MANAGER
+        if (Input.GetMouseButtonDown(1) ||
+            Input.GetKeyDown(KeyCode.LeftShift) ||
+            Input.GetKeyDown(KeyCode.K) ||
+            Input.GetKeyDown(KeyCode.X))
         {
-            if (Input.GetMouseButtonDown(1) ||
-                Input.GetKeyDown(KeyCode.LeftShift) ||
-                Input.GetKeyDown(KeyCode.K) ||
-                Input.GetKeyDown(KeyCode.X))
-            {
-                return true;
-            }
+            return true;
         }
-        catch
-        {
-            // Legacy Input disabled
-        }
+#endif
 
         return false;
     }

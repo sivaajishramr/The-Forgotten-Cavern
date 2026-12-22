@@ -5,11 +5,16 @@ public class PlayerMovement : MonoBehaviour
 {
     [Header("Movement Settings")]
     public float moveSpeed = 5f;
-    public float jumpForce = 10f;
+    public float jumpForce = 10.5f;
 
-    [Header("Double Jump")]
-    public int maxJumps = 2;
+    [Header("Triple Jump")]
+    public int maxJumps = 3;
     public float jumpCooldown = 0.1f;
+
+    [Header("Jump Feel")]
+    public float coyoteTime = 0.11f;
+    public float jumpBufferTime = 0.11f;
+    public float fallGravityMultiplier = 1.4f;
 
     [Header("Ground Check")]
     public Transform groundCheck;
@@ -20,14 +25,28 @@ public class PlayerMovement : MonoBehaviour
 
     private Rigidbody2D rb;
     private Animator animator;
+    private PlayerDash playerDash;
+    private PlayerGrapple playerGrapple;
 
-    private int jumpCount = 0;
+    private int jumpsRemaining = 0;
     private float jumpCooldownTimer = 0f;
+    private float coyoteTimer = 0f;
+    private float jumpBufferTimer = 0f;
+    private float baseGravityScale = 2f;
 
     private void Awake()
     {
         rb = GetComponent<Rigidbody2D>();
         animator = GetComponent<Animator>();
+        playerDash = GetComponent<PlayerDash>();
+        playerGrapple = GetComponent<PlayerGrapple>();
+
+        if (rb != null)
+        {
+            baseGravityScale = rb.gravityScale;
+        }
+
+        jumpsRemaining = maxJumps;
 
         if (groundCheck == null)
         {
@@ -57,22 +76,17 @@ public class PlayerMovement : MonoBehaviour
             }
         }
 
-        // 2. Fallback to Legacy Input (if enabled in project)
+#if ENABLE_LEGACY_INPUT_MANAGER
+        // 2. Fallback to Legacy Input (only compiled when Legacy Input Manager is enabled)
         if (Mathf.Approximately(moveInput, 0f))
         {
-            try
+            float h = Input.GetAxisRaw("Horizontal");
+            if (Mathf.Abs(h) > 0.1f)
             {
-                float h = Input.GetAxisRaw("Horizontal");
-                if (Mathf.Abs(h) > 0.1f)
-                {
-                    moveInput = Mathf.Sign(h);
-                }
-            }
-            catch
-            {
-                // Old input system disabled; ignored
+                moveInput = Mathf.Sign(h);
             }
         }
+#endif
 
         // -------------------------
         // VELOCITY
@@ -106,8 +120,12 @@ public class PlayerMovement : MonoBehaviour
         }
 
         // -------------------------
-        // RESET JUMPS WHEN GROUNDED
+        // RESET JUMPS & COYOTE TIME WHEN GROUNDED
         // -------------------------
+        bool inSpecialMovement =
+            (playerDash != null && playerDash.IsDashing) ||
+            (playerGrapple != null && playerGrapple.IsGrappling);
+
         if (jumpCooldownTimer > 0f)
         {
             jumpCooldownTimer -= Time.deltaTime;
@@ -115,52 +133,95 @@ public class PlayerMovement : MonoBehaviour
 
         // Prevent immediate ground-reset right after jumping or while still moving upward
         bool canResetJumps = jumpCooldownTimer <= 0f && (rb == null || rb.linearVelocity.y <= 0.05f);
-        if (canResetJumps && IsGrounded())
+        bool grounded = canResetJumps && IsGrounded();
+
+        if (grounded)
         {
-            jumpCount = 0;
+            jumpsRemaining = maxJumps;
+            coyoteTimer = coyoteTime;
+        }
+        else if (coyoteTimer > 0f)
+        {
+            coyoteTimer -= Time.deltaTime;
         }
 
         // -------------------------
-        // JUMP (Space or W Key)
+        // JUMP INPUT (Space / W / Up Arrow)
         // -------------------------
         bool jumpPressed = false;
 
         if (Keyboard.current != null &&
-            (Keyboard.current.spaceKey.wasPressedThisFrame || Keyboard.current.wKey.wasPressedThisFrame))
+            (Keyboard.current.spaceKey.wasPressedThisFrame ||
+             Keyboard.current.wKey.wasPressedThisFrame ||
+             Keyboard.current.upArrowKey.wasPressedThisFrame))
         {
             jumpPressed = true;
         }
 
-        if (!jumpPressed)
+#if ENABLE_LEGACY_INPUT_MANAGER
+        if (!jumpPressed &&
+            (Input.GetButtonDown("Jump") || Input.GetKeyDown(KeyCode.Space) ||
+             Input.GetKeyDown(KeyCode.W) || Input.GetKeyDown(KeyCode.UpArrow)))
         {
-            try
+            jumpPressed = true;
+        }
+#endif
+
+        if (jumpPressed)
+        {
+            jumpBufferTimer = jumpBufferTime;
+        }
+        else if (jumpBufferTimer > 0f)
+        {
+            jumpBufferTimer -= Time.deltaTime;
+        }
+
+        // Execute fixed-height ground/coyote jump or mid-air jump
+        if (jumpBufferTimer > 0f && !inSpecialMovement)
+        {
+            bool canCoyoteJump = coyoteTimer > 0f;
+            bool canAirJump = !canCoyoteJump && jumpsRemaining > 0;
+
+            if (canCoyoteJump || canAirJump)
             {
-                if (Input.GetButtonDown("Jump") || Input.GetKeyDown(KeyCode.Space) || Input.GetKeyDown(KeyCode.W))
+                if (rb != null)
                 {
-                    jumpPressed = true;
+                    if (!canCoyoteJump)
+                    {
+                        // Reset vertical velocity before applying jumpForce so mid-air jumps always feel snappy
+                        rb.linearVelocity = new Vector2(rb.linearVelocity.x, 0f);
+                    }
+
+                    rb.linearVelocity = new Vector2(rb.linearVelocity.x, jumpForce);
                 }
-            }
-            catch
-            {
-                // Old input system disabled; ignored
+
+                if (canCoyoteJump)
+                {
+                    jumpsRemaining = Mathf.Max(0, maxJumps - 1);
+                    coyoteTimer = 0f;
+                }
+                else
+                {
+                    jumpsRemaining--;
+                }
+
+                jumpBufferTimer = 0f;
+                jumpCooldownTimer = jumpCooldown;
+                OnJumped?.Invoke();
+
+                if (animator != null)
+                {
+                    animator.SetTrigger("Jump");
+                }
             }
         }
 
-        if (jumpPressed && jumpCount < maxJumps)
+        // Consistent gravity with crisp descent (never overrides dash/grapple zero-gravity)
+        if (!inSpecialMovement && rb != null)
         {
-            if (rb != null)
-            {
-                rb.linearVelocity = new Vector2(rb.linearVelocity.x, jumpForce);
-            }
-
-            jumpCount++;
-            jumpCooldownTimer = jumpCooldown;
-            OnJumped?.Invoke();
-
-            if (animator != null)
-            {
-                animator.SetTrigger("Jump");
-            }
+            rb.gravityScale = rb.linearVelocity.y < 0f
+                ? baseGravityScale * fallGravityMultiplier
+                : baseGravityScale;
         }
     }
 
