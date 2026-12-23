@@ -219,10 +219,10 @@ TextureImporter:
       name: AcidSmoke_Puff_Clean
       rect:
         serializedVersion: 2
-        x: 76.79999
-        y: 76.79999
-        width: 870.4
-        height: 870.4
+        x: 204
+        y: 226
+        width: 1695
+        height: 1552
       alignment: 0
       pivot: {x: 0.5, y: 0.5}
       border: {x: 0, y: 0, z: 0, w: 0}

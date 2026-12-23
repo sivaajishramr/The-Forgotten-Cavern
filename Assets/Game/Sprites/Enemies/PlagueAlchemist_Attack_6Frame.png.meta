@@ -1,0 +1,353 @@
+fileFormatVersion: 2
+guid: 214d8d8add797ff47870299a90d626f0
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 1870024166595894183
+    second: PlagueAlchemist_Attack_6Frame_0
+  - first:
+      213: 420347166888471520
+    second: PlagueAlchemist_Attack_6Frame_1
+  - first:
+      213: 8393410062620091637
+    second: PlagueAlchemist_Attack_6Frame_2
+  - first:
+      213: 1791521921672336355
+    second: PlagueAlchemist_Attack_6Frame_3
+  - first:
+      213: 7725741985418626315
+    second: PlagueAlchemist_Attack_6Frame_4
+  - first:
+      213: -5963458915779219722
+    second: PlagueAlchemist_Attack_6Frame_5
+  - first:
+      213: 7332188177130946680
+    second: PlagueAlchemist_Attack_6Frame_6
+  - first:
+      213: -4266606955926548077
+    second: PlagueAlchemist_Attack_6Frame_7
+  - first:
+      213: -6402026535841901415
+    second: PlagueAlchemist_Attack_6Frame_8
+  - first:
+      213: 5815629216381733122
+    second: PlagueAlchemist_Attack_6Frame_9
+  - first:
+      213: 6097237824843645379
+    second: PlagueAlchemist_Attack_6Frame_10
+  - first:
+      213: -3270743112926318135
+    second: PlagueAlchemist_Attack_6Frame_11
+  - first:
+      213: 2441367416456704636
+    second: PlagueAlchemist_Attack_6Frame_12
+  - first:
+      213: 3267068231221673470
+    second: PlagueAlchemist_Attack_6Frame_13
+  - first:
+      213: -407901658304334367
+    second: PlagueAlchemist_Attack_6Frame_14
+  - first:
+      213: -6894151714485792668
+    second: PlagueAlchemist_Attack_6Frame_15
+  - first:
+      213: 7821492995071390597
+    second: PlagueAlchemist_Attack_6Frame_16
+  - first:
+      213: 5494061880260712208
+    second: PlagueAlchemist_Attack_6Frame_17
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 219.72
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 4096
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 80
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: PlagueAlchemist_Attack_0
+      rect:
+        serializedVersion: 2
+        x: 72
+        y: 802
+        width: 584
+        height: 578
+      alignment: 9
+      pivot: {x: 0.60238224, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 1b5e1a2a7d88847498fdbb97b0745885
+      internalID: 2042790052
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlagueAlchemist_Attack_1
+      rect:
+        serializedVersion: 2
+        x: 922
+        y: 802
+        width: 646
+        height: 626
+      alignment: 9
+      pivot: {x: 0.6346642, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e3f76f1941958294b9be28c0000bac15
+      internalID: -1236705699
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlagueAlchemist_Attack_2
+      rect:
+        serializedVersion: 2
+        x: 1956
+        y: 802
+        width: 703
+        height: 573
+      alignment: 9
+      pivot: {x: 0.26929265, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 029d83d01a5037d46831ab7281f4a268
+      internalID: 1076358935
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlagueAlchemist_Attack_3
+      rect:
+        serializedVersion: 2
+        x: 170
+        y: 47
+        width: 789
+        height: 644
+      alignment: 9
+      pivot: {x: 0.26710552, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ceb82484ebe2d5b4499b816068bc696a
+      internalID: -1915576336
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlagueAlchemist_Attack_4
+      rect:
+        serializedVersion: 2
+        x: 1075
+        y: 47
+        width: 664
+        height: 597
+      alignment: 9
+      pivot: {x: 0.4859725, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: e6ec68332f26693458bcb08e29c885f0
+      internalID: -123041201
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: PlagueAlchemist_Attack_5
+      rect:
+        serializedVersion: 2
+        x: 2042
+        y: 47
+        width: 471
+        height: 631
+      alignment: 9
+      pivot: {x: 0.28020743, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 106a87615ef59334d80fdb31b2917651
+      internalID: 1138427818
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 7b857a248e8f8bc4fa67259aa20afb02
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      PlagueAlchemist_Attack_0: 2042790052
+      PlagueAlchemist_Attack_1: -1236705699
+      PlagueAlchemist_Attack_2: 1076358935
+      PlagueAlchemist_Attack_3: -1915576336
+      PlagueAlchemist_Attack_4: -123041201
+      PlagueAlchemist_Attack_5: 1138427818
+      PlagueAlchemist_Attack_6Frame_0: 1870024166595894183
+      PlagueAlchemist_Attack_6Frame_1: 420347166888471520
+      PlagueAlchemist_Attack_6Frame_10: 6097237824843645379
+      PlagueAlchemist_Attack_6Frame_11: -3270743112926318135
+      PlagueAlchemist_Attack_6Frame_12: 2441367416456704636
+      PlagueAlchemist_Attack_6Frame_13: 3267068231221673470
+      PlagueAlchemist_Attack_6Frame_14: -407901658304334367
+      PlagueAlchemist_Attack_6Frame_15: -6894151714485792668
+      PlagueAlchemist_Attack_6Frame_16: 7821492995071390597
+      PlagueAlchemist_Attack_6Frame_17: 5494061880260712208
+      PlagueAlchemist_Attack_6Frame_2: 8393410062620091637
+      PlagueAlchemist_Attack_6Frame_3: 1791521921672336355
+      PlagueAlchemist_Attack_6Frame_4: 7725741985418626315
+      PlagueAlchemist_Attack_6Frame_5: -5963458915779219722
+      PlagueAlchemist_Attack_6Frame_6: 7332188177130946680
+      PlagueAlchemist_Attack_6Frame_7: -4266606955926548077
+      PlagueAlchemist_Attack_6Frame_8: -6402026535841901415
+      PlagueAlchemist_Attack_6Frame_9: 5815629216381733122
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
