@@ -1,0 +1,309 @@
+fileFormatVersion: 2
+guid: b06026b8d60f61a43b12f0f223d8f175
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 9003095439167767245
+    second: MothSilkOracle_Idle_6Frame_0
+  - first:
+      213: 886253148509563937
+    second: MothSilkOracle_Idle_6Frame_1
+  - first:
+      213: 4752328982758847598
+    second: MothSilkOracle_Idle_6Frame_2
+  - first:
+      213: 1563393668715803962
+    second: MothSilkOracle_Idle_6Frame_3
+  - first:
+      213: 8036271444170777818
+    second: MothSilkOracle_Idle_6Frame_4
+  - first:
+      213: 5578161747843262947
+    second: MothSilkOracle_Idle_6Frame_5
+  - first:
+      213: -4880368927885487116
+    second: MothSilkOracle_Idle_6Frame_6
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 192.86
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 80
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: MothSilkOracle_Idle_0
+      rect:
+        serializedVersion: 2
+        x: 142
+        y: 799
+        width: 575
+        height: 633
+      alignment: 9
+      pivot: {x: 0.5040683, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a680e86e1272bda43bd891ff26d767d5
+      internalID: -31679450
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MothSilkOracle_Idle_1
+      rect:
+        serializedVersion: 2
+        x: 1023
+        y: 799
+        width: 609
+        height: 631
+      alignment: 9
+      pivot: {x: 0.49912146, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a78bbd4d9f75d134180d9516036c7931
+      internalID: 1161308870
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MothSilkOracle_Idle_2
+      rect:
+        serializedVersion: 2
+        x: 1917
+        y: 801
+        width: 605
+        height: 633
+      alignment: 9
+      pivot: {x: 0.5102446, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 659b7174e165de44890c905b4afb29c6
+      internalID: 1472138844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MothSilkOracle_Idle_3
+      rect:
+        serializedVersion: 2
+        x: 139
+        y: 42
+        width: 589
+        height: 620
+      alignment: 9
+      pivot: {x: 0.5029885, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: c15b49f914a6a0942b28ac26fcdd3334
+      internalID: 1828689520
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MothSilkOracle_Idle_4
+      rect:
+        serializedVersion: 2
+        x: 1040
+        y: 40
+        width: 578
+        height: 622
+      alignment: 9
+      pivot: {x: 0.49405065, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f196b50b97cd0f44ab7475d6a2e429c0
+      internalID: 324381394
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: MothSilkOracle_Idle_5
+      rect:
+        serializedVersion: 2
+        x: 1933
+        y: 44
+        width: 591
+        height: 635
+      alignment: 9
+      pivot: {x: 0.41670567, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b7343df18bbcd9a47ad864d7ed44e76c
+      internalID: 1503579538
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: f1e00d2b92703664bb8da730bd714369
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      MothSilkOracle_Idle_0: -31679450
+      MothSilkOracle_Idle_1: 1161308870
+      MothSilkOracle_Idle_2: 1472138844
+      MothSilkOracle_Idle_3: 1828689520
+      MothSilkOracle_Idle_4: 324381394
+      MothSilkOracle_Idle_5: 1503579538
+      MothSilkOracle_Idle_6Frame_0: 9003095439167767245
+      MothSilkOracle_Idle_6Frame_1: 886253148509563937
+      MothSilkOracle_Idle_6Frame_2: 4752328982758847598
+      MothSilkOracle_Idle_6Frame_3: 1563393668715803962
+      MothSilkOracle_Idle_6Frame_4: 8036271444170777818
+      MothSilkOracle_Idle_6Frame_5: 5578161747843262947
+      MothSilkOracle_Idle_6Frame_6: -4880368927885487116
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

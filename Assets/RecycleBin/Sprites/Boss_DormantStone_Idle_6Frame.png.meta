@@ -1,0 +1,349 @@
+fileFormatVersion: 2
+guid: 8fef96446f6547a4f82218f43d0b249e
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 2548834040727846143
+    second: Boss_DormantStone_Idle_6Frame_0
+  - first:
+      213: 2282688325637751541
+    second: Boss_DormantStone_Idle_6Frame_1
+  - first:
+      213: -3853638301214878900
+    second: Boss_DormantStone_Idle_6Frame_2
+  - first:
+      213: -7142449938558861141
+    second: Boss_DormantStone_Idle_6Frame_3
+  - first:
+      213: 7709716368971010863
+    second: Boss_DormantStone_Idle_6Frame_4
+  - first:
+      213: 6453379429591790370
+    second: Boss_DormantStone_Idle_6Frame_5
+  - first:
+      213: 8695245194025446065
+    second: Boss_DormantStone_Idle_6Frame_6
+  - first:
+      213: 5589565431052775143
+    second: Boss_DormantStone_Idle_6Frame_7
+  - first:
+      213: -7431239933296450598
+    second: Boss_DormantStone_Idle_6Frame_8
+  - first:
+      213: -3186032149663015524
+    second: Boss_DormantStone_Idle_6Frame_9
+  - first:
+      213: 6879886851025867161
+    second: Boss_DormantStone_Idle_6Frame_10
+  - first:
+      213: 8590403715720023905
+    second: Boss_DormantStone_Idle_6Frame_11
+  - first:
+      213: -1840763399025014243
+    second: Boss_DormantStone_Idle_6Frame_12
+  - first:
+      213: -4710917955060935048
+    second: Boss_DormantStone_Idle_6Frame_13
+  - first:
+      213: 8895983094202331995
+    second: Boss_DormantStone_Idle_6Frame_14
+  - first:
+      213: -7929739932241536186
+    second: Boss_DormantStone_Idle_6Frame_15
+  - first:
+      213: -4918203307872209749
+    second: Boss_DormantStone_Idle_6Frame_16
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 71.24183
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 80
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Boss_DormantStone_0
+      rect:
+        serializedVersion: 2
+        x: 19
+        y: 741
+        width: 588
+        height: 771
+      alignment: 9
+      pivot: {x: 0.5595233, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 954bd7cfdba574345887de3e1e190491
+      internalID: -1770083726
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_DormantStone_1
+      rect:
+        serializedVersion: 2
+        x: 738
+        y: 756
+        width: 538
+        height: 722
+      alignment: 9
+      pivot: {x: 0.5593794, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bc55cd51ec508964d8d6d9c5f0d4800d
+      internalID: 1784939745
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_DormantStone_2
+      rect:
+        serializedVersion: 2
+        x: 1381
+        y: 746
+        width: 574
+        height: 721
+      alignment: 9
+      pivot: {x: 0.5584399, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a1b56abbdcfd855448021d07e3f7f186
+      internalID: 1959716164
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_DormantStone_3
+      rect:
+        serializedVersion: 2
+        x: 2028
+        y: 675
+        width: 584
+        height: 777
+      alignment: 9
+      pivot: {x: 0.5576828, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 900b567ce73f17c408b1917542b730f8
+      internalID: 1827858185
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_DormantStone_4
+      rect:
+        serializedVersion: 2
+        x: 48
+        y: 16
+        width: 600
+        height: 678
+      alignment: 9
+      pivot: {x: 0.5596088, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: a9d3f26333543cc40a8cfcdbb56ef360
+      internalID: 1746697431
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Boss_DormantStone_5
+      rect:
+        serializedVersion: 2
+        x: 710
+        y: 1
+        width: 583
+        height: 719
+      alignment: 9
+      pivot: {x: 0.5594832, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 05a0a2d2c812d7342a5360cbc5934de0
+      internalID: -251515137
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 5ca3545058b5eb3469edcff615a2d348
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Boss_DormantStone_0: -1770083726
+      Boss_DormantStone_1: 1784939745
+      Boss_DormantStone_2: 1959716164
+      Boss_DormantStone_3: 1827858185
+      Boss_DormantStone_4: 1746697431
+      Boss_DormantStone_5: -251515137
+      Boss_DormantStone_Idle_6Frame_0: 2548834040727846143
+      Boss_DormantStone_Idle_6Frame_1: 2282688325637751541
+      Boss_DormantStone_Idle_6Frame_10: 6879886851025867161
+      Boss_DormantStone_Idle_6Frame_11: 8590403715720023905
+      Boss_DormantStone_Idle_6Frame_12: -1840763399025014243
+      Boss_DormantStone_Idle_6Frame_13: -4710917955060935048
+      Boss_DormantStone_Idle_6Frame_14: 8895983094202331995
+      Boss_DormantStone_Idle_6Frame_15: -7929739932241536186
+      Boss_DormantStone_Idle_6Frame_16: -4918203307872209749
+      Boss_DormantStone_Idle_6Frame_2: -3853638301214878900
+      Boss_DormantStone_Idle_6Frame_3: -7142449938558861141
+      Boss_DormantStone_Idle_6Frame_4: 7709716368971010863
+      Boss_DormantStone_Idle_6Frame_5: 6453379429591790370
+      Boss_DormantStone_Idle_6Frame_6: 8695245194025446065
+      Boss_DormantStone_Idle_6Frame_7: 5589565431052775143
+      Boss_DormantStone_Idle_6Frame_8: -7431239933296450598
+      Boss_DormantStone_Idle_6Frame_9: -3186032149663015524
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

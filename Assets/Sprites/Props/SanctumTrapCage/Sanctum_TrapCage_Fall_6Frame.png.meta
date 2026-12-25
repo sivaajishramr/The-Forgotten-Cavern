@@ -1,0 +1,405 @@
+fileFormatVersion: 2
+guid: 100b82084648e2d42806d544d1e2dc0a
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 5173553132998332120
+    second: Sanctum_TrapCage_Fall_6Frame_0
+  - first:
+      213: -8919374481452180443
+    second: Sanctum_TrapCage_Fall_6Frame_1
+  - first:
+      213: 7158601013564462140
+    second: Sanctum_TrapCage_Fall_6Frame_2
+  - first:
+      213: -5953505321047583695
+    second: Sanctum_TrapCage_Fall_6Frame_3
+  - first:
+      213: 5737769482910204427
+    second: Sanctum_TrapCage_Fall_6Frame_4
+  - first:
+      213: -6026662177881177590
+    second: Sanctum_TrapCage_Fall_6Frame_5
+  - first:
+      213: 6028160575243958578
+    second: Sanctum_TrapCage_Fall_6Frame_6
+  - first:
+      213: 6890360610835169505
+    second: Sanctum_TrapCage_Fall_6Frame_7
+  - first:
+      213: -8873178287238179452
+    second: Sanctum_TrapCage_Fall_6Frame_8
+  - first:
+      213: -5113332059952017375
+    second: Sanctum_TrapCage_Fall_6Frame_9
+  - first:
+      213: -4472520424875885737
+    second: Sanctum_TrapCage_Fall_6Frame_10
+  - first:
+      213: 2810443448819539482
+    second: Sanctum_TrapCage_Fall_6Frame_11
+  - first:
+      213: 2438077366110461480
+    second: Sanctum_TrapCage_Fall_6Frame_12
+  - first:
+      213: 4749196268727674918
+    second: Sanctum_TrapCage_Fall_6Frame_13
+  - first:
+      213: -8495225934516133659
+    second: Sanctum_TrapCage_Fall_6Frame_14
+  - first:
+      213: 2509828265633047498
+    second: Sanctum_TrapCage_Fall_6Frame_15
+  - first:
+      213: 2409791153889272754
+    second: Sanctum_TrapCage_Fall_6Frame_16
+  - first:
+      213: -6620486583154611261
+    second: Sanctum_TrapCage_Fall_6Frame_17
+  - first:
+      213: 2183634399092415760
+    second: Sanctum_TrapCage_Fall_6Frame_18
+  - first:
+      213: 6980295727307067999
+    second: Sanctum_TrapCage_Fall_6Frame_19
+  - first:
+      213: -8060703691737771920
+    second: Sanctum_TrapCage_Fall_6Frame_20
+  - first:
+      213: -7897785554711344468
+    second: Sanctum_TrapCage_Fall_6Frame_21
+  - first:
+      213: -557428579910777722
+    second: Sanctum_TrapCage_Fall_6Frame_22
+  - first:
+      213: -5054073594679836016
+    second: Sanctum_TrapCage_Fall_6Frame_23
+  - first:
+      213: 9213933327500663789
+    second: Sanctum_TrapCage_Fall_6Frame_24
+  - first:
+      213: 5474122410537620333
+    second: Sanctum_TrapCage_Fall_6Frame_25
+  - first:
+      213: 1407989302888796657
+    second: Sanctum_TrapCage_Fall_6Frame_26
+  - first:
+      213: -5699895451646741240
+    second: Sanctum_TrapCage_Fall_6Frame_27
+  - first:
+      213: -3701992996063293907
+    second: Sanctum_TrapCage_Fall_6Frame_28
+  - first:
+      213: 2579792115958688882
+    second: Sanctum_TrapCage_Fall_6Frame_29
+  - first:
+      213: -7994412448932557696
+    second: Sanctum_TrapCage_Fall_6Frame_30
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 107.83411
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 80
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: Sanctum_TrapCage_0
+      rect:
+        serializedVersion: 2
+        x: 109
+        y: 800
+        width: 454
+        height: 712
+      alignment: 9
+      pivot: {x: 0.4864865, y: 0.005964215}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b7dce97d695132f458711ac740b93fb2
+      internalID: -2032908844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sanctum_TrapCage_1
+      rect:
+        serializedVersion: 2
+        x: 778
+        y: 764
+        width: 460
+        height: 748
+      alignment: 9
+      pivot: {x: 0.49833333, y: 0.003787879}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: d63284691f208844fa5a4aab9f2a5d21
+      internalID: 748935858
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sanctum_TrapCage_2
+      rect:
+        serializedVersion: 2
+        x: 1398
+        y: 720
+        width: 566
+        height: 792
+      alignment: 9
+      pivot: {x: 0.49633253, y: 0.009191177}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 6e203018ade70f04a85cd0779a432573
+      internalID: 1660132415
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sanctum_TrapCage_3
+      rect:
+        serializedVersion: 2
+        x: 1995
+        y: 697
+        width: 693
+        height: 804
+      alignment: 9
+      pivot: {x: 0.51014197, y: 0.010330578}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 0dcc6568b2824cc42bf40ef4ed398b3f
+      internalID: -252193609
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sanctum_TrapCage_4
+      rect:
+        serializedVersion: 2
+        x: 10
+        y: 10
+        width: 687
+        height: 710
+      alignment: 9
+      pivot: {x: 0.51008064, y: 0.018518519}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f7f0b0027629f464288c54e898dafaa1
+      internalID: -244481337
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: Sanctum_TrapCage_5
+      rect:
+        serializedVersion: 2
+        x: 726
+        y: 0
+        width: 615
+        height: 692
+      alignment: 9
+      pivot: {x: 0.50870645, y: 0.004255319}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 12b6228ae5678db4f91918ff36167f4d
+      internalID: 1967689803
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 59ea5f2431b7874449d42e059a74ce30
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      Sanctum_TrapCage_0: -2032908844
+      Sanctum_TrapCage_1: 748935858
+      Sanctum_TrapCage_2: 1660132415
+      Sanctum_TrapCage_3: -252193609
+      Sanctum_TrapCage_4: -244481337
+      Sanctum_TrapCage_5: 1967689803
+      Sanctum_TrapCage_Fall_6Frame_0: 5173553132998332120
+      Sanctum_TrapCage_Fall_6Frame_1: -8919374481452180443
+      Sanctum_TrapCage_Fall_6Frame_10: -4472520424875885737
+      Sanctum_TrapCage_Fall_6Frame_11: 2810443448819539482
+      Sanctum_TrapCage_Fall_6Frame_12: 2438077366110461480
+      Sanctum_TrapCage_Fall_6Frame_13: 4749196268727674918
+      Sanctum_TrapCage_Fall_6Frame_14: -8495225934516133659
+      Sanctum_TrapCage_Fall_6Frame_15: 2509828265633047498
+      Sanctum_TrapCage_Fall_6Frame_16: 2409791153889272754
+      Sanctum_TrapCage_Fall_6Frame_17: -6620486583154611261
+      Sanctum_TrapCage_Fall_6Frame_18: 2183634399092415760
+      Sanctum_TrapCage_Fall_6Frame_19: 6980295727307067999
+      Sanctum_TrapCage_Fall_6Frame_2: 7158601013564462140
+      Sanctum_TrapCage_Fall_6Frame_20: -8060703691737771920
+      Sanctum_TrapCage_Fall_6Frame_21: -7897785554711344468
+      Sanctum_TrapCage_Fall_6Frame_22: -557428579910777722
+      Sanctum_TrapCage_Fall_6Frame_23: -5054073594679836016
+      Sanctum_TrapCage_Fall_6Frame_24: 9213933327500663789
+      Sanctum_TrapCage_Fall_6Frame_25: 5474122410537620333
+      Sanctum_TrapCage_Fall_6Frame_26: 1407989302888796657
+      Sanctum_TrapCage_Fall_6Frame_27: -5699895451646741240
+      Sanctum_TrapCage_Fall_6Frame_28: -3701992996063293907
+      Sanctum_TrapCage_Fall_6Frame_29: 2579792115958688882
+      Sanctum_TrapCage_Fall_6Frame_3: -5953505321047583695
+      Sanctum_TrapCage_Fall_6Frame_30: -7994412448932557696
+      Sanctum_TrapCage_Fall_6Frame_4: 5737769482910204427
+      Sanctum_TrapCage_Fall_6Frame_5: -6026662177881177590
+      Sanctum_TrapCage_Fall_6Frame_6: 6028160575243958578
+      Sanctum_TrapCage_Fall_6Frame_7: 6890360610835169505
+      Sanctum_TrapCage_Fall_6Frame_8: -8873178287238179452
+      Sanctum_TrapCage_Fall_6Frame_9: -5113332059952017375
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

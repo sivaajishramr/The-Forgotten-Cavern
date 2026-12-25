@@ -1,0 +1,6 @@
+{
+  "name": "RecycleBin.Excluded",
+  "defineConstraints": [
+    "ENABLE_RECYCLE_BIN_SCRIPTS"
+  ]
+}

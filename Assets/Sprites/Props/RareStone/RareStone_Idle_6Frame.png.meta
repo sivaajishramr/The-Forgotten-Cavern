@@ -1,0 +1,541 @@
+fileFormatVersion: 2
+guid: 99b45528ad5a9cd4fa3e4c5514f65383
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: 4668679406534923284
+    second: RareStone_Idle_6Frame_0
+  - first:
+      213: 1052432229043156612
+    second: RareStone_Idle_6Frame_1
+  - first:
+      213: 6703501488546676476
+    second: RareStone_Idle_6Frame_2
+  - first:
+      213: 4235661423750245980
+    second: RareStone_Idle_6Frame_3
+  - first:
+      213: -4929383559217162572
+    second: RareStone_Idle_6Frame_4
+  - first:
+      213: -4929401343972329619
+    second: RareStone_Idle_6Frame_5
+  - first:
+      213: -4600277515077365541
+    second: RareStone_Idle_6Frame_6
+  - first:
+      213: 8809036036589984938
+    second: RareStone_Idle_6Frame_7
+  - first:
+      213: -272175274328565482
+    second: RareStone_Idle_6Frame_8
+  - first:
+      213: -2882046579482652457
+    second: RareStone_Idle_6Frame_9
+  - first:
+      213: 6868160177098918581
+    second: RareStone_Idle_6Frame_10
+  - first:
+      213: -681944189161203366
+    second: RareStone_Idle_6Frame_11
+  - first:
+      213: -6468629072177580060
+    second: RareStone_Idle_6Frame_12
+  - first:
+      213: 464597659377418761
+    second: RareStone_Idle_6Frame_13
+  - first:
+      213: -7148575431337997887
+    second: RareStone_Idle_6Frame_14
+  - first:
+      213: 4658959415354726551
+    second: RareStone_Idle_6Frame_15
+  - first:
+      213: -1909678373969307668
+    second: RareStone_Idle_6Frame_16
+  - first:
+      213: -6452447465143155673
+    second: RareStone_Idle_6Frame_17
+  - first:
+      213: 35802948088952687
+    second: RareStone_Idle_6Frame_18
+  - first:
+      213: -3019371083490311600
+    second: RareStone_Idle_6Frame_19
+  - first:
+      213: -6495638472179739371
+    second: RareStone_Idle_6Frame_20
+  - first:
+      213: -1098058825143714790
+    second: RareStone_Idle_6Frame_21
+  - first:
+      213: 2651881612049269409
+    second: RareStone_Idle_6Frame_22
+  - first:
+      213: 4711484153685808182
+    second: RareStone_Idle_6Frame_23
+  - first:
+      213: -1339447048312897519
+    second: RareStone_Idle_6Frame_24
+  - first:
+      213: -2104873162240901138
+    second: RareStone_Idle_6Frame_25
+  - first:
+      213: -1648994817347662384
+    second: RareStone_Idle_6Frame_26
+  - first:
+      213: 7147135192676586075
+    second: RareStone_Idle_6Frame_27
+  - first:
+      213: -6089929635422313471
+    second: RareStone_Idle_6Frame_28
+  - first:
+      213: 3046040958109336864
+    second: RareStone_Idle_6Frame_29
+  - first:
+      213: -3523102436294065467
+    second: RareStone_Idle_6Frame_30
+  - first:
+      213: -7029746316361626205
+    second: RareStone_Idle_6Frame_31
+  - first:
+      213: -8225915283843170931
+    second: RareStone_Idle_6Frame_32
+  - first:
+      213: 8014797112151501615
+    second: RareStone_Idle_6Frame_33
+  - first:
+      213: -8342195585940973208
+    second: RareStone_Idle_6Frame_34
+  - first:
+      213: -5523833308106007847
+    second: RareStone_Idle_6Frame_35
+  - first:
+      213: 9146243347238124639
+    second: RareStone_Idle_6Frame_36
+  - first:
+      213: -4840045926549889381
+    second: RareStone_Idle_6Frame_37
+  - first:
+      213: 6138490884112289899
+    second: RareStone_Idle_6Frame_38
+  - first:
+      213: -2196617347379529078
+    second: RareStone_Idle_6Frame_39
+  - first:
+      213: 566008984959805578
+    second: RareStone_Idle_6Frame_40
+  - first:
+      213: -2204445849467384825
+    second: RareStone_Idle_6Frame_41
+  - first:
+      213: 3795642621681369630
+    second: RareStone_Idle_6Frame_42
+  - first:
+      213: 6915347436557086914
+    second: RareStone_Idle_6Frame_43
+  - first:
+      213: -7027912656948520265
+    second: RareStone_Idle_6Frame_44
+  - first:
+      213: -2295805908873114927
+    second: RareStone_Idle_6Frame_45
+  - first:
+      213: 8304390097137977196
+    second: RareStone_Idle_6Frame_46
+  - first:
+      213: 1178197570111447829
+    second: RareStone_Idle_6Frame_47
+  - first:
+      213: -2938367753923058573
+    second: RareStone_Idle_6Frame_48
+  - first:
+      213: 2357051996893774505
+    second: RareStone_Idle_6Frame_49
+  - first:
+      213: 3784498917594841371
+    second: RareStone_Idle_6Frame_50
+  - first:
+      213: 6003202078375168786
+    second: RareStone_Idle_6Frame_51
+  - first:
+      213: -1956753799013239791
+    second: RareStone_Idle_6Frame_52
+  - first:
+      213: -1970477540336473690
+    second: RareStone_Idle_6Frame_53
+  - first:
+      213: -544860687752194436
+    second: RareStone_Idle_6Frame_54
+  - first:
+      213: -4889866620676561977
+    second: RareStone_Idle_6Frame_55
+  - first:
+      213: -5805435602392658757
+    second: RareStone_Idle_6Frame_56
+  - first:
+      213: 1171962404819664708
+    second: RareStone_Idle_6Frame_57
+  - first:
+      213: -8479560380317767137
+    second: RareStone_Idle_6Frame_58
+  - first:
+      213: 4577139777612690237
+    second: RareStone_Idle_6Frame_59
+  - first:
+      213: 690539910829229618
+    second: RareStone_Idle_6Frame_60
+  - first:
+      213: -4100935118996088376
+    second: RareStone_Idle_6Frame_61
+  - first:
+      213: 5407193617076807048
+    second: RareStone_Idle_6Frame_62
+  - first:
+      213: 3824174941732295812
+    second: RareStone_Idle_6Frame_63
+  - first:
+      213: 8139233447290634445
+    second: RareStone_Idle_6Frame_64
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 390
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 80
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: RareStone_0
+      rect:
+        serializedVersion: 2
+        x: 78
+        y: 712
+        width: 558
+        height: 725
+      alignment: 9
+      pivot: {x: 0.50116324, y: 0.5265751}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ad4dd7b9fd28b0844a1055402de2894a
+      internalID: -743368261
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RareStone_1
+      rect:
+        serializedVersion: 2
+        x: 744
+        y: 760
+        width: 577
+        height: 712
+      alignment: 9
+      pivot: {x: 0.5255971, y: 0.48252615}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 965582720e19f0643891b7065950d7c1
+      internalID: -1035181921
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RareStone_2
+      rect:
+        serializedVersion: 2
+        x: 1391
+        y: 709
+        width: 612
+        height: 769
+      alignment: 9
+      pivot: {x: 0.5214065, y: 0.48180386}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 7f55683999790ea499b93942c21d015c
+      internalID: 917108731
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RareStone_3
+      rect:
+        serializedVersion: 2
+        x: 2048
+        y: 728
+        width: 597
+        height: 760
+      alignment: 9
+      pivot: {x: 0.5104682, y: 0.48468545}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 201a0febc58a68546bdef0f82500f4a3
+      internalID: 1501793162
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RareStone_4
+      rect:
+        serializedVersion: 2
+        x: 51
+        y: 8
+        width: 610
+        height: 704
+      alignment: 9
+      pivot: {x: 0.5181763, y: 0.48115215}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 10d0a01dc5a51fe4880a86a6cc8a1cc4
+      internalID: 2127659997
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: RareStone_5
+      rect:
+        serializedVersion: 2
+        x: 720
+        y: 8
+        width: 591
+        height: 709
+      alignment: 9
+      pivot: {x: 0.5175788, y: 0.48107043}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 744d23f194c001d44bcda3d4af33b4d8
+      internalID: -1990284804
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: 555da2e9eeacee34abde09a85869bdce
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      RareStone_0: -743368261
+      RareStone_1: -1035181921
+      RareStone_2: 917108731
+      RareStone_3: 1501793162
+      RareStone_4: 2127659997
+      RareStone_5: -1990284804
+      RareStone_Idle_6Frame_0: 4668679406534923284
+      RareStone_Idle_6Frame_1: 1052432229043156612
+      RareStone_Idle_6Frame_10: 6868160177098918581
+      RareStone_Idle_6Frame_11: -681944189161203366
+      RareStone_Idle_6Frame_12: -6468629072177580060
+      RareStone_Idle_6Frame_13: 464597659377418761
+      RareStone_Idle_6Frame_14: -7148575431337997887
+      RareStone_Idle_6Frame_15: 4658959415354726551
+      RareStone_Idle_6Frame_16: -1909678373969307668
+      RareStone_Idle_6Frame_17: -6452447465143155673
+      RareStone_Idle_6Frame_18: 35802948088952687
+      RareStone_Idle_6Frame_19: -3019371083490311600
+      RareStone_Idle_6Frame_2: 6703501488546676476
+      RareStone_Idle_6Frame_20: -6495638472179739371
+      RareStone_Idle_6Frame_21: -1098058825143714790
+      RareStone_Idle_6Frame_22: 2651881612049269409
+      RareStone_Idle_6Frame_23: 4711484153685808182
+      RareStone_Idle_6Frame_24: -1339447048312897519
+      RareStone_Idle_6Frame_25: -2104873162240901138
+      RareStone_Idle_6Frame_26: -1648994817347662384
+      RareStone_Idle_6Frame_27: 7147135192676586075
+      RareStone_Idle_6Frame_28: -6089929635422313471
+      RareStone_Idle_6Frame_29: 3046040958109336864
+      RareStone_Idle_6Frame_3: 4235661423750245980
+      RareStone_Idle_6Frame_30: -3523102436294065467
+      RareStone_Idle_6Frame_31: -7029746316361626205
+      RareStone_Idle_6Frame_32: -8225915283843170931
+      RareStone_Idle_6Frame_33: 8014797112151501615
+      RareStone_Idle_6Frame_34: -8342195585940973208
+      RareStone_Idle_6Frame_35: -5523833308106007847
+      RareStone_Idle_6Frame_36: 9146243347238124639
+      RareStone_Idle_6Frame_37: -4840045926549889381
+      RareStone_Idle_6Frame_38: 6138490884112289899
+      RareStone_Idle_6Frame_39: -2196617347379529078
+      RareStone_Idle_6Frame_4: -4929383559217162572
+      RareStone_Idle_6Frame_40: 566008984959805578
+      RareStone_Idle_6Frame_41: -2204445849467384825
+      RareStone_Idle_6Frame_42: 3795642621681369630
+      RareStone_Idle_6Frame_43: 6915347436557086914
+      RareStone_Idle_6Frame_44: -7027912656948520265
+      RareStone_Idle_6Frame_45: -2295805908873114927
+      RareStone_Idle_6Frame_46: 8304390097137977196
+      RareStone_Idle_6Frame_47: 1178197570111447829
+      RareStone_Idle_6Frame_48: -2938367753923058573
+      RareStone_Idle_6Frame_49: 2357051996893774505
+      RareStone_Idle_6Frame_5: -4929401343972329619
+      RareStone_Idle_6Frame_50: 3784498917594841371
+      RareStone_Idle_6Frame_51: 6003202078375168786
+      RareStone_Idle_6Frame_52: -1956753799013239791
+      RareStone_Idle_6Frame_53: -1970477540336473690
+      RareStone_Idle_6Frame_54: -544860687752194436
+      RareStone_Idle_6Frame_55: -4889866620676561977
+      RareStone_Idle_6Frame_56: -5805435602392658757
+      RareStone_Idle_6Frame_57: 1171962404819664708
+      RareStone_Idle_6Frame_58: -8479560380317767137
+      RareStone_Idle_6Frame_59: 4577139777612690237
+      RareStone_Idle_6Frame_6: -4600277515077365541
+      RareStone_Idle_6Frame_60: 690539910829229618
+      RareStone_Idle_6Frame_61: -4100935118996088376
+      RareStone_Idle_6Frame_62: 5407193617076807048
+      RareStone_Idle_6Frame_63: 3824174941732295812
+      RareStone_Idle_6Frame_64: 8139233447290634445
+      RareStone_Idle_6Frame_7: 8809036036589984938
+      RareStone_Idle_6Frame_8: -272175274328565482
+      RareStone_Idle_6Frame_9: -2882046579482652457
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

@@ -1,0 +1,557 @@
+fileFormatVersion: 2
+guid: df8d326a25036f7438d4af5b51294aed
+TextureImporter:
+  internalIDToNameTable:
+  - first:
+      213: -2201819876620434964
+    second: FungalOverlord_SlamImpact_6Frame_0
+  - first:
+      213: 457162633321088701
+    second: FungalOverlord_SlamImpact_6Frame_1
+  - first:
+      213: -1930513620155301494
+    second: FungalOverlord_SlamImpact_6Frame_2
+  - first:
+      213: -2691914675334841687
+    second: FungalOverlord_SlamImpact_6Frame_3
+  - first:
+      213: 1700249030901505139
+    second: FungalOverlord_SlamImpact_6Frame_4
+  - first:
+      213: 6831935179347246359
+    second: FungalOverlord_SlamImpact_6Frame_5
+  - first:
+      213: 5549804060287147367
+    second: FungalOverlord_SlamImpact_6Frame_6
+  - first:
+      213: -2860052494550874791
+    second: FungalOverlord_SlamImpact_6Frame_7
+  - first:
+      213: 2732237320813132489
+    second: FungalOverlord_SlamImpact_6Frame_8
+  - first:
+      213: 3226226040393915264
+    second: FungalOverlord_SlamImpact_6Frame_9
+  - first:
+      213: 4219817027089163475
+    second: FungalOverlord_SlamImpact_6Frame_10
+  - first:
+      213: 7496498507445407892
+    second: FungalOverlord_SlamImpact_6Frame_11
+  - first:
+      213: 3623738155820314878
+    second: FungalOverlord_SlamImpact_6Frame_12
+  - first:
+      213: -4275529331401344685
+    second: FungalOverlord_SlamImpact_6Frame_13
+  - first:
+      213: -4752180703158629704
+    second: FungalOverlord_SlamImpact_6Frame_14
+  - first:
+      213: -7881067392575835530
+    second: FungalOverlord_SlamImpact_6Frame_15
+  - first:
+      213: 493760330411067915
+    second: FungalOverlord_SlamImpact_6Frame_16
+  - first:
+      213: 5675828081896383798
+    second: FungalOverlord_SlamImpact_6Frame_17
+  - first:
+      213: 5642779137866548404
+    second: FungalOverlord_SlamImpact_6Frame_18
+  - first:
+      213: 3209435697168798200
+    second: FungalOverlord_SlamImpact_6Frame_19
+  - first:
+      213: 1467599605563021733
+    second: FungalOverlord_SlamImpact_6Frame_20
+  - first:
+      213: 8157198887003913066
+    second: FungalOverlord_SlamImpact_6Frame_21
+  - first:
+      213: 4311614605121199509
+    second: FungalOverlord_SlamImpact_6Frame_22
+  - first:
+      213: -5179856570301511494
+    second: FungalOverlord_SlamImpact_6Frame_23
+  - first:
+      213: 6132699373697916501
+    second: FungalOverlord_SlamImpact_6Frame_24
+  - first:
+      213: -7018523522859182299
+    second: FungalOverlord_SlamImpact_6Frame_25
+  - first:
+      213: -7325748302948784525
+    second: FungalOverlord_SlamImpact_6Frame_26
+  - first:
+      213: 1172991578461977913
+    second: FungalOverlord_SlamImpact_6Frame_27
+  - first:
+      213: 468201341353933519
+    second: FungalOverlord_SlamImpact_6Frame_28
+  - first:
+      213: -606469649084862108
+    second: FungalOverlord_SlamImpact_6Frame_29
+  - first:
+      213: 4799896295260976936
+    second: FungalOverlord_SlamImpact_6Frame_30
+  - first:
+      213: 9022202854936620145
+    second: FungalOverlord_SlamImpact_6Frame_31
+  - first:
+      213: -6058584619632546811
+    second: FungalOverlord_SlamImpact_6Frame_32
+  - first:
+      213: 5846677067922946390
+    second: FungalOverlord_SlamImpact_6Frame_33
+  - first:
+      213: 3739524777714463494
+    second: FungalOverlord_SlamImpact_6Frame_34
+  - first:
+      213: 8090564971263753292
+    second: FungalOverlord_SlamImpact_6Frame_35
+  - first:
+      213: -133644073899083107
+    second: FungalOverlord_SlamImpact_6Frame_36
+  - first:
+      213: 4187745934618136305
+    second: FungalOverlord_SlamImpact_6Frame_37
+  - first:
+      213: -6888670051686225775
+    second: FungalOverlord_SlamImpact_6Frame_38
+  - first:
+      213: -377448182788867781
+    second: FungalOverlord_SlamImpact_6Frame_39
+  - first:
+      213: -2165626622853094012
+    second: FungalOverlord_SlamImpact_6Frame_40
+  - first:
+      213: -3806687740709750536
+    second: FungalOverlord_SlamImpact_6Frame_41
+  - first:
+      213: 6336091799970853471
+    second: FungalOverlord_SlamImpact_6Frame_42
+  - first:
+      213: 8950006034168362949
+    second: FungalOverlord_SlamImpact_6Frame_43
+  - first:
+      213: -801875389923834459
+    second: FungalOverlord_SlamImpact_6Frame_44
+  - first:
+      213: -5764702706367877538
+    second: FungalOverlord_SlamImpact_6Frame_45
+  - first:
+      213: 4551145373929104673
+    second: FungalOverlord_SlamImpact_6Frame_46
+  - first:
+      213: -1724501615875931520
+    second: FungalOverlord_SlamImpact_6Frame_47
+  - first:
+      213: -2793566825546907797
+    second: FungalOverlord_SlamImpact_6Frame_48
+  - first:
+      213: -3666348143310325583
+    second: FungalOverlord_SlamImpact_6Frame_49
+  - first:
+      213: -4006505593559733294
+    second: FungalOverlord_SlamImpact_6Frame_50
+  - first:
+      213: -2743014062279853651
+    second: FungalOverlord_SlamImpact_6Frame_51
+  - first:
+      213: -1450907099288510733
+    second: FungalOverlord_SlamImpact_6Frame_52
+  - first:
+      213: -2476463391742613355
+    second: FungalOverlord_SlamImpact_6Frame_53
+  - first:
+      213: -1977473886561966335
+    second: FungalOverlord_SlamImpact_6Frame_54
+  - first:
+      213: 6347514967513050085
+    second: FungalOverlord_SlamImpact_6Frame_55
+  - first:
+      213: -922798929818412831
+    second: FungalOverlord_SlamImpact_6Frame_56
+  - first:
+      213: -8197721419547929985
+    second: FungalOverlord_SlamImpact_6Frame_57
+  - first:
+      213: -5878403559994017800
+    second: FungalOverlord_SlamImpact_6Frame_58
+  - first:
+      213: 6911275466643989936
+    second: FungalOverlord_SlamImpact_6Frame_59
+  - first:
+      213: -149514531600570862
+    second: FungalOverlord_SlamImpact_6Frame_60
+  - first:
+      213: -741600106159776344
+    second: FungalOverlord_SlamImpact_6Frame_61
+  - first:
+      213: 5109791211951842423
+    second: FungalOverlord_SlamImpact_6Frame_62
+  - first:
+      213: 8721316705244543011
+    second: FungalOverlord_SlamImpact_6Frame_63
+  - first:
+      213: -7407280972559009297
+    second: FungalOverlord_SlamImpact_6Frame_64
+  - first:
+      213: -6004867854046547559
+    second: FungalOverlord_SlamImpact_6Frame_65
+  - first:
+      213: 7954810802544620595
+    second: FungalOverlord_SlamImpact_6Frame_66
+  - first:
+      213: -4240002720249781424
+    second: FungalOverlord_SlamImpact_6Frame_67
+  - first:
+      213: 7445814146110982228
+    second: FungalOverlord_SlamImpact_6Frame_68
+  externalObjects: {}
+  serializedVersion: 13
+  mipmaps:
+    mipMapMode: 0
+    enableMipMap: 0
+    sRGBTexture: 1
+    linearTexture: 0
+    fadeOut: 0
+    borderMipMap: 0
+    mipMapsPreserveCoverage: 0
+    alphaTestReferenceValue: 0.5
+    mipMapFadeDistanceStart: 1
+    mipMapFadeDistanceEnd: 3
+  bumpmap:
+    convertToNormalMap: 0
+    externalNormalMap: 0
+    heightScale: 0.25
+    normalMapFilter: 0
+    flipGreenChannel: 0
+  isReadable: 0
+  streamingMipmaps: 0
+  streamingMipmapsPriority: 0
+  vTOnly: 0
+  ignoreMipmapLimit: 0
+  grayScaleToAlpha: 0
+  generateCubemap: 6
+  cubemapConvolution: 0
+  seamlessCubemap: 0
+  textureFormat: 1
+  maxTextureSize: 2048
+  textureSettings:
+    serializedVersion: 2
+    filterMode: 1
+    aniso: 1
+    mipBias: 0
+    wrapU: 1
+    wrapV: 1
+    wrapW: 1
+  nPOTScale: 0
+  lightmap: 0
+  compressionQuality: 50
+  spriteMode: 2
+  spriteExtrude: 1
+  spriteMeshType: 0
+  alignment: 0
+  spritePivot: {x: 0.5, y: 0.5}
+  spritePixelsToUnits: 139.79593
+  spriteBorder: {x: 0, y: 0, z: 0, w: 0}
+  spriteGenerateFallbackPhysicsShape: 1
+  alphaUsage: 1
+  alphaIsTransparency: 1
+  spriteTessellationDetail: -1
+  textureType: 8
+  textureShape: 1
+  singleChannelComponent: 0
+  flipbookRows: 1
+  flipbookColumns: 1
+  maxTextureSizeSet: 0
+  compressionQualitySet: 0
+  textureFormatSet: 0
+  ignorePngGamma: 0
+  applyGammaDecoding: 0
+  swizzle: 50462976
+  cookieLightType: 0
+  platformSettings:
+  - serializedVersion: 4
+    buildTarget: DefaultTexturePlatform
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 80
+    crunchedCompression: 1
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Standalone
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: Android
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  - serializedVersion: 4
+    buildTarget: WebGL
+    maxTextureSize: 2048
+    resizeAlgorithm: 0
+    textureFormat: -1
+    textureCompression: 1
+    compressionQuality: 50
+    crunchedCompression: 0
+    allowsAlphaSplitting: 0
+    overridden: 0
+    ignorePlatformSupport: 0
+    androidETC2FallbackOverride: 0
+    forceMaximumCompressionQuality_BC6H_BC7: 0
+  spriteSheet:
+    serializedVersion: 2
+    sprites:
+    - serializedVersion: 2
+      name: FO_SlamImpact_0
+      rect:
+        serializedVersion: 2
+        x: 62
+        y: 576
+        width: 547
+        height: 584
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 2d2ea989a1450fe409285367b960655d
+      internalID: 1310583675
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FO_SlamImpact_1
+      rect:
+        serializedVersion: 2
+        x: 667
+        y: 740
+        width: 672
+        height: 596
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: bc377c962a9c9334aaee86cba447f43e
+      internalID: 146967437
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FO_SlamImpact_2
+      rect:
+        serializedVersion: 2
+        x: 1358
+        y: 748
+        width: 661
+        height: 635
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: ecc152740277ff64daf38fcca4c50413
+      internalID: 1180234397
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FO_SlamImpact_3
+      rect:
+        serializedVersion: 2
+        x: 2024
+        y: 770
+        width: 664
+        height: 531
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: b2eee42affc36624baacab89b8a9e8a3
+      internalID: 544745844
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FO_SlamImpact_4
+      rect:
+        serializedVersion: 2
+        x: 20
+        y: 25
+        width: 662
+        height: 341
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: 3b8450c9269096c4bb509a9f9dbc1888
+      internalID: 433426203
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    - serializedVersion: 2
+      name: FO_SlamImpact_5
+      rect:
+        serializedVersion: 2
+        x: 716
+        y: 26
+        width: 628
+        height: 332
+      alignment: 7
+      pivot: {x: 0.5, y: 0}
+      border: {x: 0, y: 0, z: 0, w: 0}
+      customData: 
+      outline: []
+      physicsShape: []
+      tessellationDetail: 0
+      bones: []
+      spriteID: f6a95ad44f798724b99669914531e4e8
+      internalID: 1797148772
+      vertices: []
+      indices: 
+      edges: []
+      weights: []
+    outline: []
+    customData: 
+    physicsShape: []
+    bones: []
+    spriteID: b9ee6a7a1fd22334087d1e4b5d57869f
+    internalID: 0
+    vertices: []
+    indices: 
+    edges: []
+    weights: []
+    secondaryTextures: []
+    spriteCustomMetadata:
+      entries: []
+    nameFileIdTable:
+      FO_SlamImpact_0: 1310583675
+      FO_SlamImpact_1: 146967437
+      FO_SlamImpact_2: 1180234397
+      FO_SlamImpact_3: 544745844
+      FO_SlamImpact_4: 433426203
+      FO_SlamImpact_5: 1797148772
+      FungalOverlord_SlamImpact_6Frame_0: -2201819876620434964
+      FungalOverlord_SlamImpact_6Frame_1: 457162633321088701
+      FungalOverlord_SlamImpact_6Frame_10: 4219817027089163475
+      FungalOverlord_SlamImpact_6Frame_11: 7496498507445407892
+      FungalOverlord_SlamImpact_6Frame_12: 3623738155820314878
+      FungalOverlord_SlamImpact_6Frame_13: -4275529331401344685
+      FungalOverlord_SlamImpact_6Frame_14: -4752180703158629704
+      FungalOverlord_SlamImpact_6Frame_15: -7881067392575835530
+      FungalOverlord_SlamImpact_6Frame_16: 493760330411067915
+      FungalOverlord_SlamImpact_6Frame_17: 5675828081896383798
+      FungalOverlord_SlamImpact_6Frame_18: 5642779137866548404
+      FungalOverlord_SlamImpact_6Frame_19: 3209435697168798200
+      FungalOverlord_SlamImpact_6Frame_2: -1930513620155301494
+      FungalOverlord_SlamImpact_6Frame_20: 1467599605563021733
+      FungalOverlord_SlamImpact_6Frame_21: 8157198887003913066
+      FungalOverlord_SlamImpact_6Frame_22: 4311614605121199509
+      FungalOverlord_SlamImpact_6Frame_23: -5179856570301511494
+      FungalOverlord_SlamImpact_6Frame_24: 6132699373697916501
+      FungalOverlord_SlamImpact_6Frame_25: -7018523522859182299
+      FungalOverlord_SlamImpact_6Frame_26: -7325748302948784525
+      FungalOverlord_SlamImpact_6Frame_27: 1172991578461977913
+      FungalOverlord_SlamImpact_6Frame_28: 468201341353933519
+      FungalOverlord_SlamImpact_6Frame_29: -606469649084862108
+      FungalOverlord_SlamImpact_6Frame_3: -2691914675334841687
+      FungalOverlord_SlamImpact_6Frame_30: 4799896295260976936
+      FungalOverlord_SlamImpact_6Frame_31: 9022202854936620145
+      FungalOverlord_SlamImpact_6Frame_32: -6058584619632546811
+      FungalOverlord_SlamImpact_6Frame_33: 5846677067922946390
+      FungalOverlord_SlamImpact_6Frame_34: 3739524777714463494
+      FungalOverlord_SlamImpact_6Frame_35: 8090564971263753292
+      FungalOverlord_SlamImpact_6Frame_36: -133644073899083107
+      FungalOverlord_SlamImpact_6Frame_37: 4187745934618136305
+      FungalOverlord_SlamImpact_6Frame_38: -6888670051686225775
+      FungalOverlord_SlamImpact_6Frame_39: -377448182788867781
+      FungalOverlord_SlamImpact_6Frame_4: 1700249030901505139
+      FungalOverlord_SlamImpact_6Frame_40: -2165626622853094012
+      FungalOverlord_SlamImpact_6Frame_41: -3806687740709750536
+      FungalOverlord_SlamImpact_6Frame_42: 6336091799970853471
+      FungalOverlord_SlamImpact_6Frame_43: 8950006034168362949
+      FungalOverlord_SlamImpact_6Frame_44: -801875389923834459
+      FungalOverlord_SlamImpact_6Frame_45: -5764702706367877538
+      FungalOverlord_SlamImpact_6Frame_46: 4551145373929104673
+      FungalOverlord_SlamImpact_6Frame_47: -1724501615875931520
+      FungalOverlord_SlamImpact_6Frame_48: -2793566825546907797
+      FungalOverlord_SlamImpact_6Frame_49: -3666348143310325583
+      FungalOverlord_SlamImpact_6Frame_5: 6831935179347246359
+      FungalOverlord_SlamImpact_6Frame_50: -4006505593559733294
+      FungalOverlord_SlamImpact_6Frame_51: -2743014062279853651
+      FungalOverlord_SlamImpact_6Frame_52: -1450907099288510733
+      FungalOverlord_SlamImpact_6Frame_53: -2476463391742613355
+      FungalOverlord_SlamImpact_6Frame_54: -1977473886561966335
+      FungalOverlord_SlamImpact_6Frame_55: 6347514967513050085
+      FungalOverlord_SlamImpact_6Frame_56: -922798929818412831
+      FungalOverlord_SlamImpact_6Frame_57: -8197721419547929985
+      FungalOverlord_SlamImpact_6Frame_58: -5878403559994017800
+      FungalOverlord_SlamImpact_6Frame_59: 6911275466643989936
+      FungalOverlord_SlamImpact_6Frame_6: 5549804060287147367
+      FungalOverlord_SlamImpact_6Frame_60: -149514531600570862
+      FungalOverlord_SlamImpact_6Frame_61: -741600106159776344
+      FungalOverlord_SlamImpact_6Frame_62: 5109791211951842423
+      FungalOverlord_SlamImpact_6Frame_63: 8721316705244543011
+      FungalOverlord_SlamImpact_6Frame_64: -7407280972559009297
+      FungalOverlord_SlamImpact_6Frame_65: -6004867854046547559
+      FungalOverlord_SlamImpact_6Frame_66: 7954810802544620595
+      FungalOverlord_SlamImpact_6Frame_67: -4240002720249781424
+      FungalOverlord_SlamImpact_6Frame_68: 7445814146110982228
+      FungalOverlord_SlamImpact_6Frame_7: -2860052494550874791
+      FungalOverlord_SlamImpact_6Frame_8: 2732237320813132489
+      FungalOverlord_SlamImpact_6Frame_9: 3226226040393915264
+  mipmapLimitGroupName: 
+  pSDRemoveMatte: 0
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 
