@@ -208,6 +208,10 @@ public class DialogueManager : MonoBehaviour
             }
 
             AudioClip clip = entry.GetVoiceClip(audioLang);
+            if (clip == null && VoiceManager.Instance != null && !string.IsNullOrEmpty(entry.lineId))
+            {
+                clip = VoiceManager.Instance.GetClip(entry.lineId);
+            }
             bool hasVoiceClip = clip != null;
             if (hasVoiceClip)
             {

@@ -195,6 +195,11 @@ public class MothSilkOracleAI : MonoBehaviour, IDamageable
                 animator.ResetTrigger(AttackTriggerHash);
                 animator.SetTrigger(AttackTriggerHash);
 
+                if (VoiceManager.Instance != null)
+                {
+                    VoiceManager.Instance.PlayLine("S2_Oracle_Atk_01");
+                }
+
                 if (attackLines != null && attackLines.Length > 0 && Random.value < 0.45f)
                 {
                     ShowQuickBark(attackLines[Random.Range(0, attackLines.Length)]);
@@ -406,6 +411,10 @@ public class MothSilkOracleAI : MonoBehaviour, IDamageable
         animator.SetBool(IsSpeakingHash, false);
 
         if (dialogueRoutine != null) StopCoroutine(dialogueRoutine);
+        if (VoiceManager.Instance != null)
+        {
+            VoiceManager.Instance.PlayLine("S2_Oracle_Death_01");
+        }
         StartCoroutine(DeathRoutine());
     }
 

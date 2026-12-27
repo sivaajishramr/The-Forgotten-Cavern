@@ -1,0 +1,87 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7ac0bb10cb1f7284998ee67b0a66bf3e, type: 3}
+  m_Name: Scene1_VoiceDialogue
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueLineData
+  entries:
+  - lineId: S1_Brother_01
+    speakerNameEN: Brother
+    speakerNameTA: Brother
+    textEN: 
+    textTA: 
+    voiceClipEN: {fileID: 0}
+    voiceClipTA: {fileID: 8300000, guid: 98d3be0dcf95e004eaed90867c6b8ebf, type: 3}
+    fallbackVoiceBlip: {fileID: 0}
+    extraHoldSeconds: 0.25
+  - lineId: S1_Sister_01
+    speakerNameEN: Sister
+    speakerNameTA: Sister
+    textEN: 
+    textTA: 
+    voiceClipEN: {fileID: 0}
+    voiceClipTA: {fileID: 8300000, guid: 77bc3dcb70bb7b84eb8fece57f30e5b7, type: 3}
+    fallbackVoiceBlip: {fileID: 0}
+    extraHoldSeconds: 0.55
+  - lineId: S1_Voice_01
+    speakerNameEN: Voice
+    speakerNameTA: Voice
+    textEN: 
+    textTA: 
+    voiceClipEN: {fileID: 0}
+    voiceClipTA: {fileID: 8300000, guid: c46ecbdac27288e419add07cc782edfc, type: 3}
+    fallbackVoiceBlip: {fileID: 0}
+    extraHoldSeconds: 0.5
+  - lineId: S1_Sister_02
+    speakerNameEN: Sister
+    speakerNameTA: Sister
+    textEN: 
+    textTA: 
+    voiceClipEN: {fileID: 0}
+    voiceClipTA: {fileID: 8300000, guid: adce58f56abab3c4eb2192d42a6560f8, type: 3}
+    fallbackVoiceBlip: {fileID: 0}
+    extraHoldSeconds: 0.35
+  - lineId: S1_Stone_01
+    speakerNameEN: Stone
+    speakerNameTA: Stone
+    textEN: 
+    textTA: 
+    voiceClipEN: {fileID: 0}
+    voiceClipTA: {fileID: 8300000, guid: e7d8c89313ee76446ae27c23a83bc08a, type: 3}
+    fallbackVoiceBlip: {fileID: 0}
+    extraHoldSeconds: 0.25
+  - lineId: S1_Sister_03
+    speakerNameEN: Sister
+    speakerNameTA: Sister
+    textEN: 
+    textTA: 
+    voiceClipEN: {fileID: 0}
+    voiceClipTA: {fileID: 8300000, guid: b7ab23c4108f9214188c542e5707dd61, type: 3}
+    fallbackVoiceBlip: {fileID: 0}
+    extraHoldSeconds: 0.25
+  - lineId: S1_Stone_02
+    speakerNameEN: Stone
+    speakerNameTA: Stone
+    textEN: 
+    textTA: 
+    voiceClipEN: {fileID: 0}
+    voiceClipTA: {fileID: 8300000, guid: b59d75ccb526ed44b9b8f46560a63648, type: 3}
+    fallbackVoiceBlip: {fileID: 0}
+    extraHoldSeconds: 0.25
+  - lineId: S1_Sister_04
+    speakerNameEN: Sister
+    speakerNameTA: Sister
+    textEN: 
+    textTA: 
+    voiceClipEN: {fileID: 0}
+    voiceClipTA: {fileID: 8300000, guid: aae0e0b74c3618b44a189a202c12fcdc, type: 3}
+    fallbackVoiceBlip: {fileID: 0}
+    extraHoldSeconds: 0.15

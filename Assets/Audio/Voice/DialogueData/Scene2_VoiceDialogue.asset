@@ -1,0 +1,78 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7ac0bb10cb1f7284998ee67b0a66bf3e, type: 3}
+  m_Name: Scene2_VoiceDialogue
+  m_EditorClassIdentifier: Assembly-CSharp::DialogueLineData
+  entries:
+  - lineId: S2_Oracle_01
+    speakerNameEN: Moth Silk Oracle
+    speakerNameTA: Moth Silk Oracle
+    textEN: 
+    textTA: 
+    voiceClipEN: {fileID: 0}
+    voiceClipTA: {fileID: 8300000, guid: accfc3aa5f282a64f83771ee5e0348e5, type: 3}
+    fallbackVoiceBlip: {fileID: 0}
+    extraHoldSeconds: 0.15
+  - lineId: S2_Sister_01
+    speakerNameEN: Sister
+    speakerNameTA: Sister
+    textEN: 
+    textTA: 
+    voiceClipEN: {fileID: 0}
+    voiceClipTA: {fileID: 8300000, guid: 2282cc115c48b2448867aa3c209d6baa, type: 3}
+    fallbackVoiceBlip: {fileID: 0}
+    extraHoldSeconds: 0.25
+  - lineId: S2_Oracle_02
+    speakerNameEN: Moth Silk Oracle
+    speakerNameTA: Moth Silk Oracle
+    textEN: 
+    textTA: 
+    voiceClipEN: {fileID: 0}
+    voiceClipTA: {fileID: 8300000, guid: 15d34cc34d8009e40b1c1c3f4975ebab, type: 3}
+    fallbackVoiceBlip: {fileID: 0}
+    extraHoldSeconds: 0.25
+  - lineId: S2_Sister_02
+    speakerNameEN: Sister
+    speakerNameTA: Sister
+    textEN: 
+    textTA: 
+    voiceClipEN: {fileID: 0}
+    voiceClipTA: {fileID: 8300000, guid: ce1270cb87ece7940b0eec5620fb684d, type: 3}
+    fallbackVoiceBlip: {fileID: 0}
+    extraHoldSeconds: 0.25
+  - lineId: S2_Oracle_03
+    speakerNameEN: Moth Silk Oracle
+    speakerNameTA: Moth Silk Oracle
+    textEN: 
+    textTA: 
+    voiceClipEN: {fileID: 0}
+    voiceClipTA: {fileID: 8300000, guid: 88a244839bc5a8f41b51c0eedbfdf81c, type: 3}
+    fallbackVoiceBlip: {fileID: 0}
+    extraHoldSeconds: 0.25
+  - lineId: S2_Sister_03
+    speakerNameEN: Sister
+    speakerNameTA: Sister
+    textEN: 
+    textTA: 
+    voiceClipEN: {fileID: 0}
+    voiceClipTA: {fileID: 8300000, guid: 1f8f1c6dc6f57064bb84c2d77d7288f7, type: 3}
+    fallbackVoiceBlip: {fileID: 0}
+    extraHoldSeconds: 0.25
+  - lineId: S2_Oracle_04
+    speakerNameEN: Moth Silk Oracle
+    speakerNameTA: Moth Silk Oracle
+    textEN: 
+    textTA: 
+    voiceClipEN: {fileID: 0}
+    voiceClipTA: {fileID: 8300000, guid: 48e40a36676474846bff06664ce86037, type: 3}
+    fallbackVoiceBlip: {fileID: 0}
+    extraHoldSeconds: 0.25
