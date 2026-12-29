@@ -40,24 +40,17 @@ public class MothSilkOracleAI : MonoBehaviour, IDamageable
     [SerializeField] private TMP_Text speechBubbleText;
 
     [Header("Dialogue Lines")]
-    [SerializeField] private string[] warningLines = new[]
-    {
-        "I see no eyes upon you, wanderer... yet your brother's blood still calls below.",
-        "Turn back before the silk unravels your name.",
-        "The cavern remembers every step you take."
-    };
+    [SerializeField] private DialogueLineData scene2Dialogue;
     [SerializeField] private string[] attackLines = new[]
     {
-        "Unraveled!",
-        "Hear the rune!",
-        "Be still, threadling."
+        "Turn back!"
     };
     [SerializeField] private string[] hurtLines = new[]
     {
         "A sharp thread...",
         "Stubborn soul."
     };
-    [SerializeField] private string deathLine = "My scroll... runs blank...";
+    [SerializeField] private string deathLine = "You won't listen...";
 
     [Header("Dialogue Timing & Audio")]
     [SerializeField] private float charDelay = 0.04f;
@@ -96,6 +89,8 @@ public class MothSilkOracleAI : MonoBehaviour, IDamageable
 
         rb.constraints = RigidbodyConstraints2D.FreezeRotation;
         audioSource.playOnAwake = false;
+        audioSource.spatialBlend = 0f;
+        audioSource.panStereo = 0f;
         originalColor = spriteRenderer.color;
         currentHealth = maxHealth;
 
@@ -195,13 +190,12 @@ public class MothSilkOracleAI : MonoBehaviour, IDamageable
                 animator.ResetTrigger(AttackTriggerHash);
                 animator.SetTrigger(AttackTriggerHash);
 
-                if (VoiceManager.Instance != null)
+                if (dialogueRoutine == null && attackLines != null && attackLines.Length > 0 && Random.value < 0.45f)
                 {
-                    VoiceManager.Instance.PlayLine("S2_Oracle_Atk_01");
-                }
-
-                if (attackLines != null && attackLines.Length > 0 && Random.value < 0.45f)
-                {
+                    if (VoiceManager.Instance != null)
+                    {
+                        VoiceManager.Instance.PlayLine("S2_Oracle_Atk_01");
+                    }
                     ShowQuickBark(attackLines[Random.Range(0, attackLines.Length)]);
                 }
             }
@@ -239,17 +233,31 @@ public class MothSilkOracleAI : MonoBehaviour, IDamageable
         animator.SetBool(IsSpeakingHash, true);
         rb.linearVelocity = new Vector2(0f, rb.linearVelocity.y);
 
-        string line = (warningLines != null && warningLines.Length > 0)
-            ? warningLines[0]
-            : "Turn back, wanderer.";
-
         if (dialogueRoutine != null) StopCoroutine(dialogueRoutine);
-        dialogueRoutine = StartCoroutine(WarningRoutine(line));
+        dialogueRoutine = StartCoroutine(WarningRoutine());
     }
 
-    private IEnumerator WarningRoutine(string line)
+    private IEnumerator WarningRoutine()
     {
-        yield return TypeDialogueRoutine(line, lineHoldDuration);
+        if (scene2Dialogue != null && DialogueManager.Instance != null)
+        {
+            bool done = false;
+            DialogueManager.Instance.PlaySequence(scene2Dialogue, lockPlayerInput: false, showUI: true, () => done = true);
+            while (!done && state == OracleState.Speaking)
+            {
+                yield return null;
+            }
+        }
+        else if (VoiceManager.Instance != null)
+        {
+            yield return VoiceManager.Instance.PlayAndWait("S2_Oracle_01", 0.15f);
+            yield return VoiceManager.Instance.PlayAndWait("S2_Sister_01", 0.25f);
+            yield return VoiceManager.Instance.PlayAndWait("S2_Oracle_02", 0.25f);
+            yield return VoiceManager.Instance.PlayAndWait("S2_Sister_02", 0.25f);
+            yield return VoiceManager.Instance.PlayAndWait("S2_Oracle_03", 0.25f);
+            yield return VoiceManager.Instance.PlayAndWait("S2_Sister_03", 0.25f);
+            yield return VoiceManager.Instance.PlayAndWait("S2_Oracle_04", 0.25f);
+        }
 
         animator.SetBool(IsSpeakingHash, false);
         if (state == OracleState.Speaking)
@@ -372,6 +380,14 @@ public class MothSilkOracleAI : MonoBehaviour, IDamageable
                 StopCoroutine(dialogueRoutine);
                 dialogueRoutine = null;
             }
+            if (DialogueManager.Instance != null && DialogueManager.Instance.IsPlaying)
+            {
+                DialogueManager.Instance.StopDialogue();
+            }
+            if (VoiceManager.Instance != null)
+            {
+                VoiceManager.Instance.StopVoice();
+            }
             animator.SetBool(IsSpeakingHash, false);
             state = OracleState.Combat;
         }
@@ -411,8 +427,13 @@ public class MothSilkOracleAI : MonoBehaviour, IDamageable
         animator.SetBool(IsSpeakingHash, false);
 
         if (dialogueRoutine != null) StopCoroutine(dialogueRoutine);
+        if (DialogueManager.Instance != null && DialogueManager.Instance.IsPlaying)
+        {
+            DialogueManager.Instance.StopDialogue();
+        }
         if (VoiceManager.Instance != null)
         {
+            VoiceManager.Instance.StopVoice();
             VoiceManager.Instance.PlayLine("S2_Oracle_Death_01");
         }
         StartCoroutine(DeathRoutine());

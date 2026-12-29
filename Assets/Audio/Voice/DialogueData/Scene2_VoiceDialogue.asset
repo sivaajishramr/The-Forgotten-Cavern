@@ -16,8 +16,8 @@ MonoBehaviour:
   - lineId: S2_Oracle_01
     speakerNameEN: Moth Silk Oracle
     speakerNameTA: Moth Silk Oracle
-    textEN: 
-    textTA: 
+    textEN: Stop... don't come here! Turn back right now.
+    textTA: Stop... don't come here! Turn back right now.
     voiceClipEN: {fileID: 0}
     voiceClipTA: {fileID: 8300000, guid: accfc3aa5f282a64f83771ee5e0348e5, type: 3}
     fallbackVoiceBlip: {fileID: 0}
@@ -25,8 +25,8 @@ MonoBehaviour:
   - lineId: S2_Sister_01
     speakerNameEN: Sister
     speakerNameTA: Sister
-    textEN: 
-    textTA: 
+    textEN: S2_Sister_01
+    textTA: S2_Sister_01
     voiceClipEN: {fileID: 0}
     voiceClipTA: {fileID: 8300000, guid: 2282cc115c48b2448867aa3c209d6baa, type: 3}
     fallbackVoiceBlip: {fileID: 0}
@@ -34,8 +34,8 @@ MonoBehaviour:
   - lineId: S2_Oracle_02
     speakerNameEN: Moth Silk Oracle
     speakerNameTA: Moth Silk Oracle
-    textEN: 
-    textTA: 
+    textEN: No... you don't know what you're walking into... Don't step any closer!
+    textTA: No... you don't know what you're walking into... Don't step any closer!
     voiceClipEN: {fileID: 0}
     voiceClipTA: {fileID: 8300000, guid: 15d34cc34d8009e40b1c1c3f4975ebab, type: 3}
     fallbackVoiceBlip: {fileID: 0}
@@ -43,8 +43,8 @@ MonoBehaviour:
   - lineId: S2_Sister_02
     speakerNameEN: Sister
     speakerNameTA: Sister
-    textEN: 
-    textTA: 
+    textEN: S2_Sister_02
+    textTA: S2_Sister_02
     voiceClipEN: {fileID: 0}
     voiceClipTA: {fileID: 8300000, guid: ce1270cb87ece7940b0eec5620fb684d, type: 3}
     fallbackVoiceBlip: {fileID: 0}
@@ -52,8 +52,10 @@ MonoBehaviour:
   - lineId: S2_Oracle_03
     speakerNameEN: Moth Silk Oracle
     speakerNameTA: Moth Silk Oracle
-    textEN: 
-    textTA: 
+    textEN: Listen to me! That stone isn't what you think. Once you touch it, there's
+      no going back!
+    textTA: Listen to me! That stone isn't what you think. Once you touch it, there's
+      no going back!
     voiceClipEN: {fileID: 0}
     voiceClipTA: {fileID: 8300000, guid: 88a244839bc5a8f41b51c0eedbfdf81c, type: 3}
     fallbackVoiceBlip: {fileID: 0}
@@ -61,8 +63,8 @@ MonoBehaviour:
   - lineId: S2_Sister_03
     speakerNameEN: Sister
     speakerNameTA: Sister
-    textEN: 
-    textTA: 
+    textEN: S2_Sister_03
+    textTA: S2_Sister_03
     voiceClipEN: {fileID: 0}
     voiceClipTA: {fileID: 8300000, guid: 1f8f1c6dc6f57064bb84c2d77d7288f7, type: 3}
     fallbackVoiceBlip: {fileID: 0}
@@ -70,8 +72,8 @@ MonoBehaviour:
   - lineId: S2_Oracle_04
     speakerNameEN: Moth Silk Oracle
     speakerNameTA: Moth Silk Oracle
-    textEN: 
-    textTA: 
+    textEN: Then I can't let you pass...
+    textTA: Then I can't let you pass...
     voiceClipEN: {fileID: 0}
     voiceClipTA: {fileID: 8300000, guid: 48e40a36676474846bff06664ce86037, type: 3}
     fallbackVoiceBlip: {fileID: 0}

@@ -17,6 +17,7 @@ public enum VoiceLanguage
 /// <summary>
 /// Persistent singleton managing bilingual (Tamil default / English ready) voice-over clips,
 /// unscaled PlayAndWait with click/Space/E skip, and selective cavern reverb for S1_Voice/Stone lines.
+/// Auto-bootstraps from Resources/VoiceManager before any scene loads.
 /// </summary>
 [RequireComponent(typeof(AudioSource))]
 public class VoiceManager : MonoBehaviour
@@ -36,14 +37,38 @@ public class VoiceManager : MonoBehaviour
         {
             if (instance == null)
             {
-                instance = FindFirstObjectByType<VoiceManager>();
-                if (instance == null)
-                {
-                    GameObject go = new GameObject("VoiceManager");
-                    instance = go.AddComponent<VoiceManager>();
-                }
+                EnsureInitialized();
             }
             return instance;
+        }
+    }
+
+    [RuntimeInitializeOnLoadMethod(RuntimeInitializeLoadType.BeforeSceneLoad)]
+    private static void BootstrapOnLoad()
+    {
+        EnsureInitialized();
+    }
+
+    private static void EnsureInitialized()
+    {
+        if (instance != null) return;
+
+        instance = FindFirstObjectByType<VoiceManager>();
+        if (instance != null) return;
+
+        VoiceManager prefab = Resources.Load<VoiceManager>("VoiceManager");
+        if (prefab != null)
+        {
+            instance = Instantiate(prefab);
+            instance.name = "VoiceManager";
+            DontDestroyOnLoad(instance.gameObject);
+        }
+        else
+        {
+            Debug.LogError("[VoiceManager] Resources/VoiceManager.prefab not found! Creating empty fallback.");
+            GameObject go = new GameObject("VoiceManager");
+            instance = go.AddComponent<VoiceManager>();
+            DontDestroyOnLoad(go);
         }
     }
 
@@ -88,6 +113,8 @@ public class VoiceManager : MonoBehaviour
         voiceSource = GetComponent<AudioSource>();
         voiceSource.playOnAwake = false;
         voiceSource.spatialBlend = 0f;
+        voiceSource.panStereo = 0f;
+        voiceSource.bypassEffects = false;
 
         if (reverbFilter == null)
         {
@@ -143,14 +170,26 @@ public class VoiceManager : MonoBehaviour
 
     public AudioClip GetClip(string lineId)
     {
-        if (string.IsNullOrEmpty(lineId)) return null;
+        if (string.IsNullOrEmpty(lineId))
+        {
+            Debug.LogError("[VoiceManager] GetClip called with empty lineId.");
+            return null;
+        }
         if (lookup.Count == 0 && entries.Count > 0) RebuildLookup();
-        if (!lookup.TryGetValue(lineId, out VoiceEntry entry)) return null;
+        if (!lookup.TryGetValue(lineId, out VoiceEntry entry))
+        {
+            Debug.LogError($"[VoiceManager] Missing lineId '{lineId}' in entries (count={entries.Count}).");
+            return null;
+        }
 
         AudioClip clip = currentLanguage == VoiceLanguage.Tamil ? entry.taClip : entry.enClip;
         if (clip == null && fallbackToTamilIfMissing)
         {
             clip = entry.taClip;
+        }
+        if (clip == null)
+        {
+            Debug.LogError($"[VoiceManager] No AudioClip assigned for lineId '{lineId}' (lang={currentLanguage}).");
         }
         return clip;
     }
@@ -172,9 +211,13 @@ public class VoiceManager : MonoBehaviour
         }
 
         voiceSource.Stop();
+        voiceSource.spatialBlend = 0f;
+        voiceSource.panStereo = 0f;
         voiceSource.clip = clip;
         voiceSource.volume = Mathf.Clamp01(volume);
         voiceSource.Play();
+
+        Debug.Log($"[VoiceManager] PLAY lineId={lineId} clip={clip.name} lang={currentLanguage} len={clip.length:F2}s source={voiceSource.gameObject.name} spatialBlend={voiceSource.spatialBlend}");
         return clip.length;
     }
 
@@ -190,7 +233,6 @@ public class VoiceManager : MonoBehaviour
             yield break;
         }
 
-        // Wait one frame so the click/key that triggered the sequence doesn't immediately skip it
         yield return null;
 
         while (IsPlaying && !skipRequested)

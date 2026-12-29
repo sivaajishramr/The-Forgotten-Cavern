@@ -56,7 +56,9 @@ public class SanctumTheftCutscene : MonoBehaviour
     [SerializeField] private AudioClip stealSfx;
     [SerializeField] private AudioClip cageSlamSfx;
 
-    [Header("Events")]
+    [Header("Events & Scene 3 Dialogue")]
+    [SerializeField] private DialogueLineData scene3RescueDialogue;
+    [SerializeField] private bool unlockCageAfterDialogue = true;
     public UnityEvent onDiscoveryDialogue;
     public UnityEvent onWitchTrapped;
 
@@ -278,6 +280,14 @@ public class SanctumTheftCutscene : MonoBehaviour
 
         isCutsceneRunning = false;
         onWitchTrapped?.Invoke();
+
+        if (scene3RescueDialogue != null && DialogueManager.Instance != null)
+        {
+            DialogueManager.Instance.PlaySequence(scene3RescueDialogue, lockPlayerInput: true, showUI: true, () =>
+            {
+                if (unlockCageAfterDialogue) UnlockCage();
+            });
+        }
     }
 
     private void UpdatePetFacing(float dx)

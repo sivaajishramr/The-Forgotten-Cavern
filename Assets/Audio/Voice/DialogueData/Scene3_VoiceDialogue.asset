@@ -16,8 +16,8 @@ MonoBehaviour:
   - lineId: S3_Sister_01
     speakerNameEN: Sister
     speakerNameTA: Sister
-    textEN: 
-    textTA: 
+    textEN: S3_Sister_01
+    textTA: S3_Sister_01
     voiceClipEN: {fileID: 0}
     voiceClipTA: {fileID: 8300000, guid: d6ab724d74497314c96b263a5bcf345a, type: 3}
     fallbackVoiceBlip: {fileID: 0}
@@ -25,8 +25,8 @@ MonoBehaviour:
   - lineId: S3_Oracle_01
     speakerNameEN: Moth Silk Oracle
     speakerNameTA: Moth Silk Oracle
-    textEN: 
-    textTA: 
+    textEN: Don't be afraid... I'm here to save you.
+    textTA: Don't be afraid... I'm here to save you.
     voiceClipEN: {fileID: 0}
     voiceClipTA: {fileID: 8300000, guid: ba04505a87ba6b748bc5da65b48008b2, type: 3}
     fallbackVoiceBlip: {fileID: 0}
@@ -34,8 +34,8 @@ MonoBehaviour:
   - lineId: S3_Sister_02
     speakerNameEN: Sister
     speakerNameTA: Sister
-    textEN: 
-    textTA: 
+    textEN: S3_Sister_02
+    textTA: S3_Sister_02
     voiceClipEN: {fileID: 0}
     voiceClipTA: {fileID: 8300000, guid: ef8bb957aaea77f4eb27380e4c4dc7b1, type: 3}
     fallbackVoiceBlip: {fileID: 0}
@@ -43,8 +43,10 @@ MonoBehaviour:
   - lineId: S3_Oracle_02
     speakerNameEN: Moth Silk Oracle
     speakerNameTA: Moth Silk Oracle
-    textEN: 
-    textTA: 
+    textEN: Listen to me now... I tried to stop you earlier... his pet stole our
+      stone.
+    textTA: Listen to me now... I tried to stop you earlier... his pet stole our
+      stone.
     voiceClipEN: {fileID: 0}
     voiceClipTA: {fileID: 8300000, guid: 0dcb66fa0cb5b644fb11f1c980ecc87c, type: 3}
     fallbackVoiceBlip: {fileID: 0}
@@ -52,8 +54,8 @@ MonoBehaviour:
   - lineId: S3_Oracle_03
     speakerNameEN: Moth Silk Oracle
     speakerNameTA: Moth Silk Oracle
-    textEN: 
-    textTA: 
+    textEN: "That stone is the life\u2014the breath\u2014of this whole cave..."
+    textTA: "That stone is the life\u2014the breath\u2014of this whole cave..."
     voiceClipEN: {fileID: 0}
     voiceClipTA: {fileID: 8300000, guid: 60e51cbbe054bcf4399d42f5cd150d24, type: 3}
     fallbackVoiceBlip: {fileID: 0}
@@ -61,8 +63,8 @@ MonoBehaviour:
   - lineId: S3_Sister_03
     speakerNameEN: Sister
     speakerNameTA: Sister
-    textEN: 
-    textTA: 
+    textEN: S3_Sister_03
+    textTA: S3_Sister_03
     voiceClipEN: {fileID: 0}
     voiceClipTA: {fileID: 8300000, guid: 6542978339a0bbd4094cfcdf698e0cdb, type: 3}
     fallbackVoiceBlip: {fileID: 0}
@@ -70,8 +72,8 @@ MonoBehaviour:
   - lineId: S3_Oracle_04
     speakerNameEN: Moth Silk Oracle
     speakerNameTA: Moth Silk Oracle
-    textEN: 
-    textTA: 
+    textEN: Take my special silk power... bring our stone back.
+    textTA: Take my special silk power... bring our stone back.
     voiceClipEN: {fileID: 0}
     voiceClipTA: {fileID: 8300000, guid: bb45f26e2ac6e4541a762293702ab69a, type: 3}
     fallbackVoiceBlip: {fileID: 0}
@@ -79,8 +81,8 @@ MonoBehaviour:
   - lineId: S3_Sister_04
     speakerNameEN: Sister
     speakerNameTA: Sister
-    textEN: 
-    textTA: 
+    textEN: S3_Sister_04
+    textTA: S3_Sister_04
     voiceClipEN: {fileID: 0}
     voiceClipTA: {fileID: 8300000, guid: 3c1ca644cf588af489c63aef5ba3d6ad, type: 3}
     fallbackVoiceBlip: {fileID: 0}

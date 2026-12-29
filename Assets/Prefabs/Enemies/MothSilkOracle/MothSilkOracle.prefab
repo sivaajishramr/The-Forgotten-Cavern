@@ -471,10 +471,7 @@ MonoBehaviour:
   speechBubbleCanvas: {fileID: 5569752265471167925}
   speechBubbleGroup: {fileID: 6963880246631808564}
   speechBubbleText: {fileID: 6516494820379149391}
-  warningLines:
-  - I see no eyes upon you, wanderer... yet your brother's blood still calls below.
-  - Turn back before the silk unravels your name.
-  - The cavern remembers every step you take.
+  scene2Dialogue: {fileID: 11400000, guid: 1789b7a9d9eb78d49b50314593767808, type: 2}
   attackLines:
   - Unraveled!
   - Hear the rune!
